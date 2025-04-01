@@ -1,14 +1,14 @@
 # Proyecto Orden con MIMO - Wiki
 
-Bienvenido a la Wiki oficial del proyecto **Orden con MIMO**, una aplicación de organización personal basada en el método MIMO (Mírate, Imagina, Muévete, Ordena).
+*Bienvenido a la Wiki oficial del proyecto **Orden con MIMO**, una aplicación de organización personal basada en el método MIMO (Mírate, Imagina, Muévete, Ordena).
 
 ## Objetivo del proyecto
 
-Desarrollar una aplicación web de organización personal que implemente el método MIMO para ayudar a los usuarios a gestionar sus tareas y espacios físicos de manera eficiente.
+*Desarrollar una aplicación web de organización personal que implemente el método MIMO para ayudar a los usuarios a gestionar sus tareas y espacios físicos de manera eficiente.
 
 ## Contenido de la Wiki
 
-Esta Wiki contiene toda la documentación técnica y de gestión del proyecto, organizada en las siguientes secciones:
+*Esta Wiki contiene toda la documentación técnica y de gestión del proyecto, organizada en las siguientes secciones:
 
 ## 📑 Visión General
 * **[Visión general del proyecto](./Vision-General)**
