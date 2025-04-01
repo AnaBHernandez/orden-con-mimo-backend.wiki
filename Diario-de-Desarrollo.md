@@ -62,3 +62,36 @@ Y distribuyendo las historias en tres sprints.
 
 #### Problema 2: Formato en GitHub Wiki 📋
 🖼️ **Descripción:** El formato Markdown en GitHub Wiki no mostraba correctamente los tamaños de títulos
+
+## 2 de abril de 2025
+### 📋 Tareas completadas
+- Implementación del enum `CategoriaMIMO` para representar las cuatro categorías del método MIMO
+- Implementación de la entidad `Tarea` con sus atributos básicos
+- Creación de tests unitarios para verificar la funcionalidad básica
+- Migración de toda la documentación a la Wiki de GitHub (eliminación de carpeta docs)
+
+### 📝 Detalles de implementación
+#### CategoriaMIMO
+- Se ha creado el enum con los cuatro valores del método MIMO: Mírate, Imagina, Muévete, Ordena
+- Cada valor tiene un `displayName` que incluye la acentuación correcta
+- Se ha sobrescrito el método `toString()` para mostrar el nombre formateado
+
+#### Tarea
+- Se ha implementado la entidad con anotaciones JPA
+- Atributos principales: id, nombre, descripción, fechaCreación, fechaLímite, completada, categoría
+- Valores por defecto: fechaCreación = ahora, completada = false
+- Se han incluido los métodos `equals()`, `hashCode()` y `toString()`
+
+#### Tests
+- Se han creado tests unitarios para verificar la funcionalidad básica de la entidad Tarea
+- Se ha verificado la asignación correcta de valores por defecto
+- Se ha verificado el funcionamiento correcto del enum CategoriaMIMO
+
+### ✅ Pruebas
+- Tests unitarios para la entidad Tarea: ✅ (2 tests, 0 fallos)
+
+### 📊 Progreso del Sprint
+- Sprint 1 "Configuración y entidades": 75% completado (9 de 12 puntos)
+- Epic "Configuración del proyecto": 100% completado
+- Epic "Desarrollo de entidades": 57% completado
+
