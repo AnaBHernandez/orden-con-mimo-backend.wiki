@@ -10,22 +10,22 @@ Desarrollar una aplicación web de organización personal que implemente el mét
 
 Esta Wiki contiene toda la documentación técnica y de gestión del proyecto, organizada en las siguientes secciones:
 
-### Visión General
-* [Visión general del proyecto](./Vision-General)
-* [Método MIMO](./Metodo-MIMO)
+## 📑 Visión General
+* **[Visión general del proyecto](./Vision-General)**
+* **[Método MIMO](./Metodo-MIMO)**
 
-### Documentación Técnica
-* [Arquitectura del sistema](./Arquitectura)
-* [Guía de desarrollo](./Guia-Desarrollo)
-* [Configuración del entorno](./Configuracion-Entorno)
+## 🛠️ Documentación Técnica
+* **[Arquitectura del sistema](./Arquitectura)**
+* **[Guía de desarrollo](./Guia-Desarrollo)**
+* **[Configuración del entorno](./Configuracion-Entorno)**
 
-### Gestión del Proyecto
-* [Planificación y sprints](./Planificacion)
-* [Organización en Jira](./Jira)
+## 📊 Gestión del Proyecto
+* **[Planificación y sprints](./Planificacion)**
+* **[Organización en Jira](./Jira)**
 
-### Seguimiento
-* [Diario de desarrollo](./Diario-Desarrollo)
-* [Problemas y soluciones](./Problemas-Soluciones)
+## 📝 Seguimiento
+* **[Diario de desarrollo](./Diario-Desarrollo)**
+* **[Problemas y soluciones](./Problemas-Soluciones)**
 
 ## Detalles del proyecto
 
@@ -40,14 +40,14 @@ Esta Wiki contiene toda la documentación técnica y de gestión del proyecto, o
 
 | Fase | Fechas | Estado |
 |------|--------|--------|
-| Sprint 1: Configuración y entidades | 1-7 abril | En progreso |
-| Sprint 2: Servicios y API | 8-14 abril | Pendiente |
-| Sprint 3: Interfaz y Seguridad | 15-27 abril | Pendiente |
-| Entrega final | 28 abril | Pendiente |
+| **Sprint 1**: Configuración y entidades | 1-7 abril | En progreso |
+| **Sprint 2**: Servicios y API | 8-14 abril | Pendiente |
+| **Sprint 3**: Interfaz y Seguridad | 15-27 abril | Pendiente |
+| **Entrega final** | 28 abril | Pendiente |
 
 ## Equipo
 
-* Ana Belén Hernández - Desarrollador principal
+* **Ana Belén Hernández** - Desarrollador principal
 
 ---
 
