@@ -11,64 +11,50 @@ La organización en Jira sigue una estructura basada en:
 3. **Tareas**: Actividades concretas y técnicas para implementar las historias
 4. **Sprints**: Períodos de tiempo fijos de una semana para completar un conjunto de tareas
 
-## Épicas
+## Épicas e Historias de Usuario
 
-Hemos definido 6 épicas principales que abarcan todos los aspectos del proyecto:
+### Épica: Configuración del proyecto
+- Historia: Configuración inicial del repositorio
+- Historia: Configuración de Spring Boot
+- Historia: Estructura de paquetes por funcionalidad
 
-### Épica 1: Configuración del proyecto
-- Configuración del entorno de desarrollo
-- Estructura del proyecto
-- Configuración de bases de datos
-- Configuración de herramientas
+### Épica: Desarrollo de entidades
+- Historia: Creación del enum CategoriaMIMO
+- Historia: Implementación de entidad Tarea
+- Historia: Implementación de entidad Espacio
 
-### Épica 2: Entidades y modelo de datos
-- Implementación de entidades JPA
-- Relaciones entre entidades
-- Repositorios para acceso a datos
-- Pruebas de persistencia
+### Épica: Implementación de servicios
+- Historia: Implementación de TareaService
+- Historia: Implementación de EspacioService
 
-### Épica 3: Servicios y lógica de negocio
-- Implementación de servicios para tareas
-- Implementación de servicios para espacios
-- Lógica de categorización MIMO
-- Reglas de negocio y validaciones
+### Épica: Desarrollo de API
+- Historia: Implementación de TareaRestController
+- Historia: Implementación de EspacioRestController
 
-### Épica 4: API REST
-- Controladores REST para tareas
-- Controladores REST para espacios
-- Documentación de API
-- Pruebas de integración
+### Épica: Interfaz de usuario
+- Historia: Implementación de TareaViewController
+- Historia: Implementación de EspacioViewController
+- Historia: Creación de templates Thymeleaf
 
-### Épica 5: Interfaz de usuario
-- Plantillas Thymeleaf
-- Estilos y responsividad
-- Formularios y validación
-- Dashboard y visualizaciones
-
-### Épica 6: Seguridad
-- Autenticación de usuarios
-- Autorización y roles
-- Seguridad de datos
-- Protección contra vulnerabilidades
+### Épica: Seguridad
+- Historia: Configuración de Spring Security
+- Historia: Implementación de login/logout
 
 ## Sprints
 
-El proyecto está organizado en 3 sprints principales, más un período inicial de configuración:
+El proyecto está organizado en 3 sprints principales:
 
 ### Sprint 1: Configuración y entidades (1-7 abril)
-- **Objetivo**: Configurar el proyecto y establecer el modelo de datos
-- **Épicas incluidas**: Configuración del proyecto, Entidades y modelo de datos
-- **Entregable**: Repositorio configurado con modelo de datos completo
+- Épicas incluidas: Configuración del proyecto, Desarrollo de entidades
+- Entregable: Repositorio configurado con modelo de datos completo
 
 ### Sprint 2: Servicios y API (8-14 abril)
-- **Objetivo**: Implementar la lógica de negocio y la API REST
-- **Épicas incluidas**: Servicios y lógica de negocio, API REST
-- **Entregable**: API REST funcional con endpoints para tareas y espacios
+- Épicas incluidas: Implementación de servicios, Desarrollo de API
+- Entregable: API REST funcional con endpoints para tareas y espacios
 
 ### Sprint 3: Interfaz y seguridad (15-27 abril)
-- **Objetivo**: Desarrollar la interfaz de usuario y seguridad
-- **Épicas incluidas**: Interfaz de usuario, Seguridad
-- **Entregable**: Aplicación completa y funcional con frontend
+- Épicas incluidas: Interfaz de usuario, Seguridad
+- Entregable: Aplicación completa y funcional con frontend
 
 ## Estados de las tareas
 
@@ -99,21 +85,3 @@ Las tareas se clasifican según su prioridad:
 2. **Alta**: Importantes para la funcionalidad central
 3. **Media**: Necesarias pero no urgentes
 4. **Baja**: Mejoras o características opcionales
-
-## Paneles de visualización
-
-Hemos configurado los siguientes paneles en Jira:
-
-1. **Panel Scrum**: Visión general de tareas por sprint
-2. **Backlog**: Lista completa de tareas pendientes
-3. **Tablero Kanban**: Seguimiento visual del flujo de trabajo
-4. **Roadmap**: Visión temporal de las épicas y su progreso
-
-## Informes utilizados
-
-Utilizamos los siguientes informes para analizar el progreso:
-
-1. **Burndown Chart**: Seguimiento del trabajo completado vs planificado
-2. **Velocity Chart**: Medición de la capacidad del equipo
-3. **Sprint Report**: Resumen del trabajo completado en cada sprint
-4. **Cumulative Flow Diagram**: Visualización del flujo de trabajo
