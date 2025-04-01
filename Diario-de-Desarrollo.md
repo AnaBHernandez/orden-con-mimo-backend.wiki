@@ -26,24 +26,43 @@ touch src/main/java/com/tudominio/ordenconmimo/tarea/.gitkeep
 touch src/main/java/com/tudominio/ordenconmimo/espacio/.gitkeep
 
 
-Problema 2: Organización en Jira
+#### Problema 2: Organización en Jira
 Descripción: Estructurar correctamente las épicas y historias de usuario en Jira resultaba confuso inicialmente.
 
-Solución: Se optó por una organización basada en la arquitectura del sistema, creando épicas para cada componente principal (Configuración, Entidades, Servicios, API, UI, Seguridad) y distribuyendo las historias en tres sprints.
+**Solución:** Se optó por una organización basada en la arquitectura del sistema, creando épicas para cada componente principal (Configuración, Entidades, Servicios, API, UI, Seguridad) y distribuyendo las historias en tres sprints.
 
-Problema 3: Documentación del proyecto
+#### Problema 3: Documentación del proyecto
 Descripción: No se podía acceder a Confluence para documentación debido a limitaciones de la versión gratuita.
 
-Solución: Se implementó una estructura de documentación basada en archivos Markdown dentro de la Wiki de GitHub.
+**Solución:**: Se implementó una estructura de documentación basada en archivos Markdown dentro de la Wiki de GitHub.
 
-1 de abril de 2025
-Tareas completadas
-Migración completa de documentación en formato carpeta a Wiki de GitHub
-Organización detallada de sprints en Jira con fechas y tareas específicas
-Configuración del repositorio Git con estructura base
-Problemas y soluciones
+## 1 de abril de 2025
+### Tareas completadas
+- Migración completa de documentación en formato carpeta a Wiki de GitHub
+- Organización detallada de sprints en Jira con fechas y tareas específicas
+- Configuración del repositorio Git con estructura base
+- Configuración de `application.properties` con la conexión a H2 Database
+- Configuración de la clase principal `OrdenConMimoApplication.java`
+- Migración completa de la documentación a GitHub Wiki
+- Organización y estructuración de la Wiki en secciones específicas:
+  - Visión General
+  - Método MIMO
+  - Arquitectura
+  - Guía de Desarrollo
+  - Configuración del Entorno
+  - Planificación
+  - Jira
+  - Diario de Desarrollo
+  - Problemas y Soluciones
+
+### Problemas y soluciones
+
+#### Problema 1: Migración a Wiki
 Problema 1: Migración a Wiki
 Descripción: La documentación estaba inicialmente en carpetas, pero era difícil navegar y mantener.
 
-Solución: Se migró todo el contenido a la Wiki de GitHub, creando una estructura organizada con páginas específicas para cada tema importante.
+**Solución:** Se migró todo el contenido a la Wiki de GitHub, creando una estructura organizada con páginas específicas para cada tema importante.
 
+### Próximos pasos
+- Implementación del enum CategoriaMIMO
+- Creación de la entidad Tarea
