@@ -1,6 +1,3 @@
-
-Ahora vamos a completar las dos páginas restantes:
-
 ## 9. Jira
 
 **Folder**: (dejar en blanco)
