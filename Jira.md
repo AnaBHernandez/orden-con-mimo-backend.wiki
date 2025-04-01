@@ -1,9 +1,3 @@
-## 9. Jira
-
-**Folder**: (dejar en blanco)
-**Edit message**: "Documentar organización del proyecto en Jira"
-
-```markdown
 # Organización en Jira
 
 En este proyecto utilizamos Jira como herramienta de gestión para planificar, organizar y hacer seguimiento de las tareas. Esta página detalla cómo está estructurado nuestro espacio de trabajo en Jira.
