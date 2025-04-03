@@ -189,3 +189,32 @@ Resultado:
 - Mejora en la experiencia de desarrollo
 - Entorno más estable para el desarrollo de la aplicación
 - Soporte completo para las tecnologías utilizadas en el proyecto
+
+## 🖥️ Base de datos y persistencia
+
+### 🔑 Problema: Configuración de relación bidireccional entre entidades
+
+**Contexto:** Necesitábamos implementar una relación bidireccional entre las entidades `Espacio` y `Tarea`, donde un espacio puede contener múltiples tareas y cada tarea pertenece a un solo espacio.
+
+**Impacto:** 
+- Sin una implementación correcta, podría haber inconsistencias en la base de datos
+- Posibles referencias circulares en la serialización
+- Dificultad para mantener la integridad referencial
+
+**Solución:**
+1. Implementación de anotaciones JPA adecuadas:
+   - `@OneToMany(mappedBy = "espacio", cascade = CascadeType.ALL, orphanRemoval = true)` en Espacio
+   - `@ManyToOne(fetch = FetchType.LAZY)` en Tarea
+
+2. Creación de métodos helper para mantener la consistencia:
+```java
+// En la clase Espacio
+public void addTarea(Tarea tarea) {
+    tareas.add(tarea);
+    tarea.setEspacio(this);
+}
+
+public void removeTarea(Tarea tarea) {
+    tareas.remove(tarea);
+    tarea.setEspacio(null);
+}
