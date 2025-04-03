@@ -149,3 +149,43 @@ Resultado:
 - Confirmación del comportamiento esperado de las entidades.
 - Mayor confianza en la integridad de los datos.
 - Documentación ejecutable del comportamiento de las entidades.
+
+## 🛠️ Entorno de desarrollo
+
+### ❌ Problema: VS Code no ejecutaba correctamente los tests de Java
+
+**Contexto:** El entorno de desarrollo VS Code presentaba problemas para ejecutar los tests unitarios de JUnit. No aparecían los iconos de ejecución de tests ni era posible ejecutar los tests desde la interfaz.
+
+**Impacto:** 
+- Imposibilidad de verificar la correcta implementación de las entidades mediante la UI
+- Necesidad de recurrir a la ejecución por terminal usando Maven
+- Ralentización del flujo de trabajo de desarrollo
+
+**Solución:**
+1. Desinstalación completa de VS Code:
+   - Desinstalación desde Panel de Control/Configuración
+   - Eliminación de carpetas residuales:
+     - `%APPDATA%\Code` (AppData\Roaming\Code)
+     - `%USERPROFILE%\.vscode`
+     - Carpeta `vscode-java-installer`
+
+2. Reinstalación limpia de VS Code:
+   - Instalación como administrador
+   - Marcado de la opción "Añadir a PATH"
+
+3. Instalación de JDK actualizado:
+   - Eclipse Temurin JDK 21.0.6+7 con Hotspot (LTS)
+   - Instalación integrada desde VS Code
+
+4. Instalación de extensiones específicas:
+   - Extension Pack for Java
+   - Spring Boot Extension Pack
+   - Java Test Runner
+   - Thymeleaf y Thymeleaf Snippets
+   - Spring Thymeleaf Full
+
+**Resultado:**
+- Correcto funcionamiento de la ejecución de tests desde la UI
+- Mejora en la experiencia de desarrollo
+- Entorno más estable para el desarrollo de la aplicación
+- Soporte completo para las tecnologías utilizadas en el proyecto
