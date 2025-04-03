@@ -1,68 +1,71 @@
-## Problemas y Soluciones
+# 🚀 Problemas y Soluciones  
+Esta página documenta los problemas significativos encontrados durante el desarrollo y las soluciones aplicadas. Sirve como referencia para situaciones similares en el futuro.  
 
-Esta página documenta los problemas significativos encontrados durante el desarrollo y las soluciones aplicadas. Sirve como referencia para situaciones similares que puedan surgir en el futuro.
+---
 
-## 🛠️ Organización y configuración
+## 🛠️ Organización y Configuración  
 
-### ❌ Problema: Git no reconoce carpetas vacías
+### ❌ Problema: Git no reconoce carpetas vacías  
+📌 **Contexto:** Al crear la estructura de carpetas del proyecto, Git no incluía directorios vacíos en el control de versiones.  
+⚠️ **Impacto:** Los colaboradores que clonaran el repositorio no tendrían la estructura completa de carpetas.  
 
-- **Contexto:** Al crear la estructura de carpetas del proyecto, Git no incluía directorios vacíos en el control de versiones.
-- **Impacto:** Los colaboradores que clonaran el repositorio no tendrían la estructura completa de carpetas.
+#### ✅ Solución:  
+- ✔️ Se añadieron archivos `.gitkeep` en cada directorio necesario.  
+- ✔️ Se documentó esta convención en la guía de desarrollo.  
 
-**Solución:**
-- Se añadieron archivos `.gitkeep` (archivos vacíos) en cada directorio que debía mantenerse en el repositorio.
-- Se documentó la convención en la guía de desarrollo.
+---
 
-### 📉 Problema: Documentación en Confluence inaccesible
+### 📉 Problema: Documentación en Confluence inaccesible  
+📌 **Contexto:** Se intentó usar Confluence, pero su versión gratuita tenía muchas limitaciones.  
+⚠️ **Impacto:** No se podía mantener una documentación centralizada y accesible.  
 
-Contexto: Se intentó utilizar Confluence para la documentación, pero la versión gratuita tenía limitaciones importantes.
+#### ✅ Solución:  
+- 🔄 Migración a la Wiki de GitHub.  
+- 📄 Organización en páginas específicas.  
+- 🔗 Enlace de la Wiki desde el README principal.  
 
-Impacto: No se podía mantener una documentación centralizada y accesible para el proyecto.
+#### 🎯 Resultado:  
+- ✔️ Documentación completamente accesible y editable.  
+- ✔️ Mejor integración con el código fuente.  
+- ✔️ Control de versiones para la documentación.  
 
-**Solución:**
-- Migración a la Wiki de GitHub.
-- Estructuración de la documentación en páginas específicas.
-- Enlazado de la Wiki desde el README principal.
+---
 
-Resultado:
-- Documentación completamente accesible y editable.
-- Mejor integración con el código fuente.
-- Control de versiones para la documentación.
+### 🗂️ Problema: Organización de Jira  
+📌 **Contexto:** Estructurar épicas e historias en Jira era confuso.  
+⚠️ **Impacto:** Dificultad para planificar y hacer seguimiento del progreso.  
 
-### 🗂️ Problema: Organización de Jira
+#### ✅ Solución:  
+- 📌 Organización basada en la arquitectura del sistema.  
+- 🏗️ Creación de épicas para cada componente.  
+- 📆 Distribución de tareas en sprints semanales.  
+- 🏷️ Uso consistente de etiquetas y prioridades.  
 
-Contexto: Estructurar correctamente las épicas y historias de usuario en Jira resultaba confuso inicialmente.
+#### 🎯 Resultado:  
+- ✔️ Mejor visualización del progreso.  
+- ✔️ Planificación más clara y efectiva.  
+- ✔️ Organización coherente con la estructura del código.  
 
-Impacto: Dificultad para planificar y hacer seguimiento del progreso.
+---
 
-**Solución:**
-- Organización basada en la arquitectura del sistema.
-- Creación de épicas para cada componente principal.
-- Distribución de tareas en sprints semanales.
-- Uso consistente de etiquetas y prioridades.
+## 🧑‍💻 Implementación de Entidades  
 
-Resultado:
-- Mejor visualización del progreso.
-- Planificación más clara y efectiva.
-- Organización coherente con la estructura del código.
+### 🛑 Problema: Representación de acentos en enumerados Java  
+📌 **Contexto:** Java no permite acentos en nombres de constantes `enum`, afectando las categorías **MIMO (Mírate, Imagina, Muévete, Ordena)**.  
+⚠️ **Impacto:** Las categorías aparecerían incorrectamente en la interfaz y podrían generar confusión.  
 
-## 🧑‍💻 Implementación de entidades
+#### ✅ Solución:  
+- 📝 Implementación de un atributo `displayName` en el `enum`.  
+- ⚙️ Creación de un constructor para recibir el nombre con acentos.  
+- 🔍 Método `getDisplayName()` para acceder al valor correcto.  
+- ✍️ Sobrescritura de `toString()` para devolver el nombre con acentos.  
 
-### 🛑 Problema: Representación de acentos en enumerados Java
+#### 🖥 Código Implementado:  
 
-Contexto: Necesitábamos representar las categorías MIMO (Mírate, Imagina, Muévete, Ordena) manteniendo la acentuación correcta, pero Java no permite acentos en los nombres de constantes enum.
+***
 
-Impacto: Las categorías se mostrarían incorrectamente en la interfaz de usuario y podrían confundir a los usuarios.
-
-**Solución:**
-- Implementación de un atributo displayName en el enum.
-- Creación de un constructor que reciba el nombre con acentos.
-- Implementación del método getDisplayName() para acceder al valor formateado.
-- Sobrescritura del método toString() para que devuelva el nombre con acentuación.
-
-Código implementado:
-```java
 public enum CategoriaMIMO {
+
     MIRATE("Mírate"),
     IMAGINA("Imagina"),
     MUEVETE("Muévete"),
@@ -83,138 +86,99 @@ public enum CategoriaMIMO {
         return displayName;
     }
 }
-```
+***
 
-Resultado:
-- Las categorías se muestran correctamente con sus acentos.
-- La interfaz mantiene la fidelidad a la metodología MIMO.
-- El código sigue siendo compatible con las convenciones de Java.
+🎯 Resultado:
+✔️ Las categorías se muestran correctamente con sus acentos.
 
-### 🔧 Problema: Asignación de valores por defecto en entidades JPA
+✔️ Se mantiene la fidelidad a la metodología MIMO.
 
-Contexto: Necesitábamos que ciertos campos de la entidad Tarea se inicializaran automáticamente (como la fecha de creación).
+✔️ Código compatible con las convenciones de Java.
 
-Impacto: Sin valores por defecto, habría que asignarlos manualmente en cada creación, aumentando la posibilidad de errores.
+## 🖥️ Base de Datos y Persistencia  
 
-**Solución:**
-- Implementación de un constructor adecuado.
-- Inicialización de fechaCreacion con LocalDateTime.now().
-- Inicialización de completada como false por defecto.
-- Diseño de tests unitarios para verificar la correcta inicialización.
+### 🔑 Problema: Configuración de relación bidireccional entre entidades  
+📌 **Contexto:**  
+🔹 Un **Espacio** puede contener múltiples **Tareas**, y cada **Tarea** pertenece a un solo **Espacio**.  
 
-Código implementado:
-```java
-public Tarea(String nombre, String descripcion, CategoriaMIMO categoria) {
-    this.nombre = nombre;
-    this.descripcion = descripcion;
-    this.categoria = categoria;
-    this.fechaCreacion = LocalDateTime.now();
-    this.completada = false;
-}
-```
+⚠️ **Impacto:**  
+❌ Posibles inconsistencias en la base de datos.  
+❌ Referencias circulares en la serialización.  
+❌ Dificultad para mantener la integridad referencial.  
 
-Resultado:
-- Todas las tareas tienen valores consistentes para los campos por defecto.
-- Se reduce el código necesario para crear nuevas tareas.
-- Mejora la integridad de los datos almacenados.
+#### ✅ Solución: 
 
-## 🧪 Pruebas y validación
-
-✅ Problema: Verificación de inicialización de entidades
-
-Contexto: Necesitábamos verificar que los valores por defecto de las entidades se asignaran correctamente al instanciar objetos.
-
-Impacto: Sin pruebas adecuadas, podríamos tener comportamientos inesperados en la aplicación.
-
-**Solución:**
-- Implementación de pruebas unitarias específicas para verificar la inicialización.
-- Uso de JUnit 5 para las pruebas.
-- Verificación de todos los campos con valores por defecto.
-
-Código implementado:
-```java
-@Test
-public void testCreacionTareaConValoresPorDefecto() {
-    Tarea tarea = new Tarea("Tarea de prueba", "Descripción de prueba", CategoriaMIMO.MIRATE);
+***@Entity
+public class Espacio {
+    @OneToMany(mappedBy = "espacio", cascade = CascadeType.ALL, orphanRemoval = true)
+    private List<Tarea> tareas = new ArrayList<>();
     
-    assertNotNull(tarea.getFechaCreacion(), "La fecha de creación debe inicializarse automáticamente");
-    assertFalse(tarea.isCompletada(), "La tarea debe crearse como no completada por defecto");
-    assertEquals("Tarea de prueba", tarea.getNombre(), "El nombre debe asignarse correctamente");
-    assertEquals(CategoriaMIMO.MIRATE, tarea.getCategoria(), "La categoría debe asignarse correctamente");
-    assertEquals("Mírate", tarea.getCategoria().toString(), "La categoría debe mostrar el nombre con acento");
-}
-```
-
-Resultado:
-- Confirmación del comportamiento esperado de las entidades.
-- Mayor confianza en la integridad de los datos.
-- Documentación ejecutable del comportamiento de las entidades.
-
-## 🛠️ Entorno de desarrollo
-
-### ❌ Problema: VS Code no ejecutaba correctamente los tests de Java
-
-**Contexto:** El entorno de desarrollo VS Code presentaba problemas para ejecutar los tests unitarios de JUnit. No aparecían los iconos de ejecución de tests ni era posible ejecutar los tests desde la interfaz.
-
-**Impacto:** 
-- Imposibilidad de verificar la correcta implementación de las entidades mediante la UI
-- Necesidad de recurrir a la ejecución por terminal usando Maven
-- Ralentización del flujo de trabajo de desarrollo
-
-**Solución:**
-1. Desinstalación completa de VS Code:
-   - Desinstalación desde Panel de Control/Configuración
-   - Eliminación de carpetas residuales:
-     - `%APPDATA%\Code` (AppData\Roaming\Code)
-     - `%USERPROFILE%\.vscode`
-     - Carpeta `vscode-java-installer`
-
-2. Reinstalación limpia de VS Code:
-   - Instalación como administrador
-   - Marcado de la opción "Añadir a PATH"
-
-3. Instalación de JDK actualizado:
-   - Eclipse Temurin JDK 21.0.6+7 con Hotspot (LTS)
-   - Instalación integrada desde VS Code
-
-4. Instalación de extensiones específicas:
-   - Extension Pack for Java
-   - Spring Boot Extension Pack
-   - Java Test Runner
-   - Thymeleaf y Thymeleaf Snippets
-   - Spring Thymeleaf Full
-
-**Resultado:**
-- Correcto funcionamiento de la ejecución de tests desde la UI
-- Mejora en la experiencia de desarrollo
-- Entorno más estable para el desarrollo de la aplicación
-- Soporte completo para las tecnologías utilizadas en el proyecto
-
-## 🖥️ Base de datos y persistencia
-
-### 🔑 Problema: Configuración de relación bidireccional entre entidades
-
-**Contexto:** Necesitábamos implementar una relación bidireccional entre las entidades `Espacio` y `Tarea`, donde un espacio puede contener múltiples tareas y cada tarea pertenece a un solo espacio.
-
-**Impacto:** 
-- Sin una implementación correcta, podría haber inconsistencias en la base de datos
-- Posibles referencias circulares en la serialización
-- Dificultad para mantener la integridad referencial
-
-**Solución:**
-1. Implementación de anotaciones JPA adecuadas:
-   - `@OneToMany(mappedBy = "espacio", cascade = CascadeType.ALL, orphanRemoval = true)` en Espacio
-   - `@ManyToOne(fetch = FetchType.LAZY)` en Tarea
-
-2. Creación de métodos helper para mantener la consistencia:
-```java
-// En la clase Espacio
-public void addTarea(Tarea tarea) {
-    tareas.add(tarea);
-    tarea.setEspacio(this);
+    public void addTarea(Tarea tarea) {
+        tareas.add(tarea);
+        tarea.setEspacio(this);
+    }
+    
+    public void removeTarea(Tarea tarea) {
+        tareas.remove(tarea);
+        tarea.setEspacio(null);
+    }
 }
 
-public void removeTarea(Tarea tarea) {
-    tareas.remove(tarea);
-    tarea.setEspacio(null);
+@Entity
+public class Tarea {
+    @ManyToOne(fetch = FetchType.LAZY)
+    private Espacio espacio;
 }
+***
+
+
+
+
+🎯 Resultado:
+✔️ Integridad referencial mantenida.
+✔️ Correcta persistencia en la base de datos (clave foránea espacio_id en la tabla tarea).
+✔️ Relación navegable en ambas direcciones.
+✔️ Tests unitarios confirmando el correcto funcionamiento.
+
+🔄 Problema: Acceso a la consola H2 con Spring Security habilitado
+📌 Contexto:
+🔹 Al intentar acceder a http://localhost:8080/h2-console, Spring Security bloqueaba el acceso con una pantalla de login.
+
+⚠️ Impacto:
+❌ Imposibilidad de verificar la estructura de la base de datos.
+❌ Dificultad para realizar pruebas y consultas manuales.
+❌ Obstáculo en el proceso de desarrollo y depuración.
+
+✅ Solución:
+
+
+
+*** @Configuration
+@EnableWebSecurity
+public class SecurityConfig {
+    @Bean
+    public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
+        http
+            .authorizeHttpRequests(authorize -> authorize
+                .requestMatchers("/h2-console/**").permitAll()
+                .anyRequest().authenticated()
+            )
+            .formLogin(form -> form
+                .defaultSuccessUrl("/", true)
+                .permitAll()
+            )
+            .csrf(csrf -> csrf.ignoringRequestMatchers("/h2-console/**"))
+            .headers(headers -> headers.frameOptions().sameOrigin());
+        
+        return http.build();
+    }
+}
+***
+
+
+🎯 Resultado:
+✔️ Acceso exitoso a la consola H2.
+✔️ Verificación de la estructura de la base de datos.
+✔️ Posibilidad de realizar consultas y modificaciones manuales.
+✔️ Mejor entorno para pruebas y desarrollo.
+
