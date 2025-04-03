@@ -95,3 +95,31 @@ Y distribuyendo las historias en tres sprints.
 - Epic "Configuración del proyecto": 100% completado
 - Epic "Desarrollo de entidades": 57% completado
 
+## 3 de abril de 2025 📅
+### Tareas completadas ✅
+- Resolución de problemas con el entorno de desarrollo VS Code
+- Reinstalación completa de VS Code para solucionar problemas con la ejecución de tests
+- Configuración del JDK Eclipse Temurin 21.0.6+7 con Hotspot
+- Instalación y configuración de extensiones clave para el desarrollo con Spring Boot y Thymeleaf:
+  - Extension Pack for Java
+  - Spring Boot Extension Pack
+  - Thymeleaf y Thymeleaf Snippets
+  - Spring Thymeleaf Full
+  - Thymeleaf HTML5 Snippets
+
+### Detalles técnicos 🔧
+- **Entorno Java**: Eclipse Temurin JDK 21.0.6+7 con Hotspot (LTS)
+- **Extensiones instaladas**: 
+  - Paquetes esenciales para Java y Spring Boot
+  - Complementos específicos para Thymeleaf
+  - Herramientas de test para Java
+
+### Progreso del Sprint 📊
+- Sprint 1 "Configuración y entidades": **100% completado** (12 de 12 puntos)
+- Preparación para el Sprint 2 "Implementación de repositorios y servicios"
+
+### Aprendizajes 📝
+- Importancia de mantener un entorno de desarrollo limpio y configurado correctamente
+- Beneficios de utilizar JDK LTS (Long Term Support) para proyectos empresariales
+- Impacto de las extensiones adecuadas en el flujo de trabajo y la productividad
+
