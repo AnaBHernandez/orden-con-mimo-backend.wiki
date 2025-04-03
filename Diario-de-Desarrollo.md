@@ -106,6 +106,11 @@ Y distribuyendo las historias en tres sprints.
   - Thymeleaf y Thymeleaf Snippets
   - Spring Thymeleaf Full
   - Thymeleaf HTML5 Snippets
+- Implementación completa de la entidad `Espacio` con todos sus atributos
+- Configuración de la relación bidireccional entre `Tarea` y `Espacio`
+- Creación de métodos helper para gestionar la relación bidireccional
+- Verificación de la creación correcta de tablas en la base de datos H2
+- Configuración exitosa de acceso a la consola H2
 
 ### Detalles técnicos 🔧
 - **Entorno Java**: Eclipse Temurin JDK 21.0.6+7 con Hotspot (LTS)
@@ -113,6 +118,17 @@ Y distribuyendo las historias en tres sprints.
   - Paquetes esenciales para Java y Spring Boot
   - Complementos específicos para Thymeleaf
   - Herramientas de test para Java
+- **Relación bidireccional**: Se implementó relación OneToMany/ManyToOne entre Espacio y Tarea
+- **Métodos helper**:
+  - `addTarea(Tarea tarea)`: Añade una tarea al espacio y actualiza la referencia en la tarea
+  - `removeTarea(Tarea tarea)`: Elimina una tarea del espacio y actualiza la referencia en la tarea
+- **Base de datos H2**: Verificación de la creación correcta de tablas y relaciones
+- **Tests unitarios**: Implementación exitosa de pruebas para la relación bidireccional
+
+### Verificaciones realizadas 🔍
+- Ejecución exitosa de tests unitarios: 6 tests pasados (3 para Espacio, 2 para Tarea, 1 para la aplicación)
+- Verificación de la estructura de tablas en la base de datos H2
+- Confirmación de la correcta configuración de la clave foránea entre tablas
 
 ### Progreso del Sprint 📊
 - Sprint 1 "Configuración y entidades": **100% completado** (12 de 12 puntos)
@@ -122,4 +138,9 @@ Y distribuyendo las historias en tres sprints.
 - Importancia de mantener un entorno de desarrollo limpio y configurado correctamente
 - Beneficios de utilizar JDK LTS (Long Term Support) para proyectos empresariales
 - Impacto de las extensiones adecuadas en el flujo de trabajo y la productividad
+
+### Próximos pasos 📋
+- Comenzar con la implementación de `TareaRepository` y `EspacioRepository`
+- Ajustar Jira para reflejar el avance y detallar las tareas del Sprint 2
+- Documentar el diagrama de entidades actualizado en la Wiki
 
