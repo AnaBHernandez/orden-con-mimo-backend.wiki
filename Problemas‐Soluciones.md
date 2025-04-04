@@ -1,186 +1,101 @@
 # 🚀 Problemas y Soluciones  
-Esta página documenta los problemas significativos encontrados durante el desarrollo y las soluciones aplicadas. Sirve como referencia para situaciones similares en el futuro.  
-
----
 
 ## 🛠️ Organización y Configuración  
 
 ### ❌ Problema: Git no reconoce carpetas vacías  
-📌 **Contexto:** Al crear la estructura de carpetas del proyecto, Git no incluía directorios vacíos en el control de versiones.  
-⚠️ **Impacto:** Los colaboradores que clonaran el repositorio no tendrían la estructura completa de carpetas.  
+📌 **Contexto:** Git no incluía directorios vacíos en el control de versiones.  
+⚠️ **Impacto:** Estructura incompleta al clonar.  
 
 #### ✅ Solución:  
-- ✔️ Se añadieron archivos `.gitkeep` en cada directorio necesario.  
-- ✔️ Se documentó esta convención en la guía de desarrollo.  
+- ✔️ Archivos `.gitkeep` en directorios necesarios
+- ✔️ Documentación de la convención
 
 ---
 
-### 📉 Problema: Documentación en Confluence inaccesible  
-📌 **Contexto:** Se intentó usar Confluence, pero su versión gratuita tenía muchas limitaciones.  
-⚠️ **Impacto:** No se podía mantener una documentación centralizada y accesible.  
+### 📉 Problema: Documentación en Confluence
+📌 **Contexto:** Limitaciones en versión gratuita de Confluence
+⚠️ **Impacto:** Documentación no centralizada
 
 #### ✅ Solución:  
-- 🔄 Migración a la Wiki de GitHub.  
-- 📄 Organización en páginas específicas.  
-- 🔗 Enlace de la Wiki desde el README principal.  
+- 🔄 Migración a Wiki de GitHub  
+- 📄 Organización por páginas  
+- 🔗 Enlaces desde README  
 
 #### 🎯 Resultado:  
-- ✔️ Documentación completamente accesible y editable.  
-- ✔️ Mejor integración con el código fuente.  
-- ✔️ Control de versiones para la documentación.  
+- ✔️ Documentación accesible
+- ✔️ Mejor integración
+- ✔️ Control de versiones
 
 ---
 
 ### 🗂️ Problema: Organización de Jira  
-📌 **Contexto:** Estructurar épicas e historias en Jira era confuso.  
-⚠️ **Impacto:** Dificultad para planificar y hacer seguimiento del progreso.  
+📌 **Contexto:** Confusión en estructura
+⚠️ **Impacto:** Dificultad en seguimiento
 
 #### ✅ Solución:  
-- 📌 Organización basada en la arquitectura del sistema.  
-- 🏗️ Creación de épicas para cada componente.  
-- 📆 Distribución de tareas en sprints semanales.  
-- 🏷️ Uso consistente de etiquetas y prioridades.  
+- 📌 Organización por arquitectura  
+- 🏗️ Épicas por componente  
+- 📆 Sprints semanales  
+- 🏷️ Etiquetas consistentes  
 
 #### 🎯 Resultado:  
-- ✔️ Mejor visualización del progreso.  
-- ✔️ Planificación más clara y efectiva.  
-- ✔️ Organización coherente con la estructura del código.  
+- ✔️ Mejor visualización
+- ✔️ Planificación clara
+- ✔️ Organización coherente
 
 ---
 
 ## 🧑‍💻 Implementación de Entidades  
 
-### 🛑 Problema: Representación de acentos en enumerados Java  
-📌 **Contexto:** Java no permite acentos en nombres de constantes `enum`, afectando las categorías **MIMO (Mírate, Imagina, Muévete, Ordena)**.  
-⚠️ **Impacto:** Las categorías aparecerían incorrectamente en la interfaz y podrían generar confusión.  
+### 🛑 Problema: Acentos en enumerados Java  
+📌 **Contexto:** Java no permite acentos en `enum`  
+⚠️ **Impacto:** Categorías MIMO incorrectas  
 
 #### ✅ Solución:  
-- 📝 Implementación de un atributo `displayName` en el `enum`.  
-- ⚙️ Creación de un constructor para recibir el nombre con acentos.  
-- 🔍 Método `getDisplayName()` para acceder al valor correcto.  
-- ✍️ Sobrescritura de `toString()` para devolver el nombre con acentos.  
-
-#### 🖥 Código Implementado:  
-
-***
-
-public enum CategoriaMIMO {
-
-    MIRATE("Mírate"),
-    IMAGINA("Imagina"),
-    MUEVETE("Muévete"),
-    ORDENA("Ordena");
-    
-    private final String displayName;
-    
-    CategoriaMIMO(String displayName) {
-        this.displayName = displayName;
-    }
-    
-    public String getDisplayName() {
-        return displayName;
-    }
-    
-    @Override
-    public String toString() {
-        return displayName;
-    }
-}
-***
+- 📝 Atributo `displayName`  
+- ⚙️ Constructor con acentos  
+- 🔍 Método `getDisplayName()`  
+- ✍️ Override `toString()`  
 
 🎯 Resultado:
-✔️ Las categorías se muestran correctamente con sus acentos.
+- ✔️ Categorías correctas
+- ✔️ Fidelidad MIMO
+- ✔️ Código compatible
 
-✔️ Se mantiene la fidelidad a la metodología MIMO.
-
-✔️ Código compatible con las convenciones de Java.
+---
 
 ## 🖥️ Base de Datos y Persistencia  
 
-### 🔑 Problema: Configuración de relación bidireccional entre entidades  
-📌 **Contexto:**  
-🔹 Un **Espacio** puede contener múltiples **Tareas**, y cada **Tarea** pertenece a un solo **Espacio**.  
+### 🔑 Problema: Relación bidireccional  
+📌 **Contexto:** Relación Espacio-Tareas  
+⚠️ **Impacto:** Posibles inconsistencias  
 
-⚠️ **Impacto:**  
-❌ Posibles inconsistencias en la base de datos.  
-❌ Referencias circulares en la serialización.  
-❌ Dificultad para mantener la integridad referencial.  
-
-#### ✅ Solución: 
-
-***@Entity
-public class Espacio {
-    @OneToMany(mappedBy = "espacio", cascade = CascadeType.ALL, orphanRemoval = true)
-    private List<Tarea> tareas = new ArrayList<>();
-    
-    public void addTarea(Tarea tarea) {
-        tareas.add(tarea);
-        tarea.setEspacio(this);
-    }
-    
-    public void removeTarea(Tarea tarea) {
-        tareas.remove(tarea);
-        tarea.setEspacio(null);
-    }
-}
-
-@Entity
-public class Tarea {
-    @ManyToOne(fetch = FetchType.LAZY)
-    private Espacio espacio;
-}
-***
-
-
-
+#### ✅ Solución:  
+- @OneToMany con mappedBy
+- Métodos helper
+- Cascade y orphanRemoval
+- FetchType.LAZY
 
 🎯 Resultado:
-✔️ Integridad referencial mantenida.
-✔️ Correcta persistencia en la base de datos (clave foránea espacio_id en la tabla tarea).
-✔️ Relación navegable en ambas direcciones.
-✔️ Tests unitarios confirmando el correcto funcionamiento.
+- ✔️ Integridad mantenida
+- ✔️ Persistencia correcta
+- ✔️ Tests exitosos
 
-🔄 Problema: Acceso a la consola H2 con Spring Security habilitado
-📌 Contexto:
-🔹 Al intentar acceder a http://localhost:8080/h2-console, Spring Security bloqueaba el acceso con una pantalla de login.
+---
 
-⚠️ Impacto:
-❌ Imposibilidad de verificar la estructura de la base de datos.
-❌ Dificultad para realizar pruebas y consultas manuales.
-❌ Obstáculo en el proceso de desarrollo y depuración.
+### 🔄 Problema: Acceso H2 Console  
+📌 **Contexto:** Bloqueo por Spring Security  
+⚠️ **Impacto:** Verificación impedida  
 
-✅ Solución:
-
-
-
-*** @Configuration
-@EnableWebSecurity
-public class SecurityConfig {
-    @Bean
-    public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
-        http
-            .authorizeHttpRequests(authorize -> authorize
-                .requestMatchers("/h2-console/**").permitAll()
-                .anyRequest().authenticated()
-            )
-            .formLogin(form -> form
-                .defaultSuccessUrl("/", true)
-                .permitAll()
-            )
-            .csrf(csrf -> csrf.ignoringRequestMatchers("/h2-console/**"))
-            .headers(headers -> headers.frameOptions().sameOrigin());
-        
-        return http.build();
-    }
-}
-***
-
+#### ✅ Solución:  
+- Configuración SecurityConfig
+- Desactivación CSRF
+- Ajuste frameOptions
 
 🎯 Resultado:
-✔️ Acceso exitoso a la consola H2.
-✔️ Verificación de la estructura de la base de datos.
-✔️ Posibilidad de realizar consultas y modificaciones manuales.
-✔️ Mejor entorno para pruebas y desarrollo.
+- ✔️ Acceso exitoso
+- ✔️ Verificación posible
+- ✔️ Mejor desarrollo
 
 ### 🔄 Problema: Configuración del entorno entre Replit y VS Code
 📌 **Contexto:** Necesidad de mantener el proyecto funcionando tanto en Replit como en VS Code.
