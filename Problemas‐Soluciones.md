@@ -182,3 +182,17 @@ public class SecurityConfig {
 ✔️ Posibilidad de realizar consultas y modificaciones manuales.
 ✔️ Mejor entorno para pruebas y desarrollo.
 
+### 🔄 Problema: Configuración del entorno entre Replit y VS Code
+📌 **Contexto:** Necesidad de mantener el proyecto funcionando tanto en Replit como en VS Code.
+⚠️ **Impacto:** Diferencias en la configuración y comportamiento entre ambos entornos.
+
+#### ✅ Solución:
+- 🔧 Configuración específica en `.replit` para el entorno Replit
+- ⚙️ Ajuste de `application.properties` para funcionar en ambos entornos
+- 📝 Documentación de las diferencias y configuraciones necesarias
+
+🎯 Resultado:
+✔️ Proyecto ejecutándose correctamente en ambos entornos
+✔️ Flujo de trabajo consistente
+✔️ Tests pasando en ambas plataformas
+
