@@ -97,6 +97,7 @@ src/
 + Equals/hashCode mejorados para entidades sin ID
 + Tests unitarios corregidos
 + Aplicación ejecutándose sin errores
++ Conexión a H2 database establecida
 
 🎯 Completado
 + SCRUM-22: Implementación de EspacioRepository
@@ -105,16 +106,21 @@ src/
 + SCRUM-24: Corrección del método getFechaCreacion()
 + SCRUM-25: Mejora de comparación de entidades Espacio
 + Tests para validación de identidad de objetos
++ SCRUM-26: Implementación de HomeController
++ Creación de plantillas Thymeleaf con estilo Reino de MIMO
++ Configuración de rutas básicas de navegación
++ Implementación de estilos CSS para elementos MIMO
 
 📊 Progreso
-- Sprint 2: [███████████░░░░░░░░░] 45%
+- Sprint 2: [██████████████░░░░░] 60%
 - Repositorios: [██████████████████] 100%
 - Servicios: [██████████░░░░░░░░░░] 50%
+- Vistas básicas: [████████████████] 80%
 - Tests unitarios: [████████████████] 80%
 
 📝 Próximos Pasos
-📦 Finalizar TareaService
-📦 Finalizar EspacioService
+📦 Finalizar TareaService y tests unitarios
+📦 Completar vistas de gestión de Tareas
 🌐 Iniciar Controladores REST
 🔐 Configurar seguridad personalizada
 
