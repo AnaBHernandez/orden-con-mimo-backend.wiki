@@ -98,6 +98,13 @@ src/
 + Tests unitarios corregidos
 + Aplicación ejecutándose sin errores
 + Conexión a H2 database establecida
++ TareaService y TareaServiceImpl implementados
++ EspacioServiceImpl con validación completa
++ Tests unitarios para servicios (>70% cobertura)
++ JaCoCo integrado para medición de cobertura
++ HomeController con rutas básicas
++ Vistas Thymeleaf con temática Reino MIMO
++ SecurityConfig básico implementado
 
 ### 🎯 Completado
 + SCRUM-22: Implementación de EspacioRepository
@@ -110,18 +117,36 @@ src/
 + Creación de plantillas Thymeleaf con estilo Reino de MIMO
 + Configuración de rutas básicas de navegación
 + Implementación de estilos CSS para elementos MIMO
++ TareaService y TareaServiceImpl implementados
++ EspacioServiceImpl con validación completa
++ Tests unitarios para servicios (>70% cobertura)
++ JaCoCo integrado para medición de cobertura
++ HomeController con rutas básicas
++ Vistas Thymeleaf con temática Reino MIMO
++ SecurityConfig básico implementado
+
+🎯 Completado
+SCRUM-13: Implementación de TareaService con operaciones CRUD
+SCRUM-14: Implementación de EspacioService con validación
+SCRUM-15: Tests unitarios para TareaService
+SCRUM-16: Tests unitarios para EspacioService
+SCRUM-17: Configuración de JaCoCo
+SCRUM-18: Mejora de HomeController
+SCRUM-19: Vistas con temática Reino de MIMO
+
 
 ### 📊 Progreso
-- Sprint 2: [██████████████░░░░░] 60%
+- Sprint 2: [██████████████░░░░░] 75%
 - Repositorios: [██████████████████] 100%
-- Servicios: [██████████░░░░░░░░░░] 50%
+- Servicios: [██████████░░░░░░░░░░] 100%
 - Vistas básicas: [████████████████] 80%
 - Tests unitarios: [████████████████] 80%
+- Cobertura de código: ~75%
 
 ### 📝 Próximos Pasos
-📦 Finalizar TareaService y tests unitarios
-📦 Completar vistas de gestión de Tareas
-🌐 Iniciar Controladores REST
-🔐 Configurar seguridad personalizada
+📦 Implementar controladores REST
+📦 Completar vistas de gestión de Tareas y Espacios
+🌐 Implementar manejo de formularios
+🔐 Finalizar configuración de seguridad
 
 
