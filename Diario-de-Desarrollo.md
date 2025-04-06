@@ -93,21 +93,29 @@ src/
 + Métodos de búsqueda personalizados
 + Documentación JavaDoc completa
 + Wiki actualizada
++ Campo fechaCreacion añadido a Espacio
++ Equals/hashCode mejorados para entidades sin ID
++ Tests unitarios corregidos
++ Aplicación ejecutándose sin errores
 
 🎯 Completado
 + SCRUM-22: Implementación de EspacioRepository
 + Tests unitarios para repositorio
 + Integración con modelo de datos
++ SCRUM-24: Corrección del método getFechaCreacion()
++ SCRUM-25: Mejora de comparación de entidades Espacio
++ Tests para validación de identidad de objetos
 
 📊 Progreso
-- Sprint 2: [████████░░░░░░░░░░░░░░] 33%
+- Sprint 2: [███████████░░░░░░░░░] 45%
 - Repositorios: [██████████████████] 100%
-- Servicios: [░░░░░░░░░░░░░░░░░░░░] 0%
+- Servicios: [██████████░░░░░░░░░░] 50%
+- Tests unitarios: [████████████████] 80%
 
 📝 Próximos Pasos
-📦 TareaService
-📦 EspacioService
-🌐 Controladores REST
-🧪 Tests de integración
+📦 Finalizar TareaService
+📦 Finalizar EspacioService
+🌐 Iniciar Controladores REST
+🔐 Configurar seguridad personalizada
 
 
