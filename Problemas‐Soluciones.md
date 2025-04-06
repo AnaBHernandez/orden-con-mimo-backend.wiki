@@ -111,6 +111,7 @@
 ✔️ Flujo de trabajo consistente
 ✔️ Tests pasando en ambas plataformas
 
+
 ## 🧪 Testing y Calidad de Código
 ### 🚨 Problema: Stubbing innecesario en tests Mockito
 📌 **Contexto:** Al ejecutar tests con Mockito, aparecía `UnnecessaryStubbingException`
@@ -126,45 +127,14 @@
 - ✔️ Build exitoso y tests pasando
 ---
 ### 📊 Problema: Integración de JaCoCo para cobertura
-🔍 Problema: JaCoCo configuración duplicada
-📌 Contexto: Etiqueta <build> duplicada en pom.xml
-⚠️ Impacto: Error en la construcción del proyecto
-
-✅ Solución:
-🔧 Eliminar etiqueta duplicada
-⚙️ Configurar correctamente en sección plugins
-📊 Verificar generación de informes
+📌 **Contexto:** Necesidad de verificar cobertura del 70% requerida
+⚠️ **Impacto:** Sin métricas objetivas de calidad
+#### ✅ Solución:
+- 🔧 Configuración de JaCoCo en pom.xml
+- 📊 Definición de reglas de cobertura
+- 📁 Asegurar estructura correcta sin duplicados
+- 🔍 Verificación en /target/site/jacoco/
 🎯 Resultado:
-
-✔️ JaCoCo integrado correctamente
-✔️ Informes de cobertura disponibles
-✔️ 75% de cobertura alcanzada
-🧪 Problema: UnnecessaryStubbingException en tests
-📌 Contexto: Error en tests de EspacioServiceImplTest
-⚠️ Impacto: Tests fallando con error de Mockito
-
-✅ Solución:
-🔍 Eliminación de stubbing innecesario
-✅ Adición de aserciones para variables no utilizadas
-🧹 Limpieza general de código de pruebas
-🎯 Resultado:
-
-✔️ Todos los tests pasando
-✔️ Mejor calidad de código
-✔️ Validación correcta de funcionalidad
-
-### 🖥️ Problema: Visualización de vistas Thymeleaf
-📌 Contexto: Dificultad para acceder a las vistas HTML
-⚠️ Impacto: No se podían verificar las plantillas creadas
-
-✅ Solución:
-🔄 Verificación de la ubicación de archivos HTML
-🛠️ Corrección de HomeController con anotaciones adecuadas
-🔓 Configuración de SecurityConfig para permitir acceso
-🎯 Resultado:
-
-✔️ Vistas accesibles desde navegador
-✔️ Diseño de Reino MIMO funcionando
-✔️ Navegación básica implementada
-
-
+- ✔️ Informes detallados de cobertura
+- ✔️ Identificación de áreas para mejorar
+- ✔️ Cumplimiento del requisito >70%
