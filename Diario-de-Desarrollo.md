@@ -87,8 +87,8 @@ src/
 3. 🔑 Roles y permisos
 4. 🔄 Sesiones
 
-📅 6 de abril de 2025
-✨ Logros
+## 📅 6 de abril de 2025
+### ✨ Logros
 + EspacioRepository implementado
 + Métodos de búsqueda personalizados
 + Documentación JavaDoc completa
@@ -99,7 +99,7 @@ src/
 + Aplicación ejecutándose sin errores
 + Conexión a H2 database establecida
 
-🎯 Completado
+### 🎯 Completado
 + SCRUM-22: Implementación de EspacioRepository
 + Tests unitarios para repositorio
 + Integración con modelo de datos
@@ -111,14 +111,14 @@ src/
 + Configuración de rutas básicas de navegación
 + Implementación de estilos CSS para elementos MIMO
 
-📊 Progreso
+### 📊 Progreso
 - Sprint 2: [██████████████░░░░░] 60%
 - Repositorios: [██████████████████] 100%
 - Servicios: [██████████░░░░░░░░░░] 50%
 - Vistas básicas: [████████████████] 80%
 - Tests unitarios: [████████████████] 80%
 
-📝 Próximos Pasos
+### 📝 Próximos Pasos
 📦 Finalizar TareaService y tests unitarios
 📦 Completar vistas de gestión de Tareas
 🌐 Iniciar Controladores REST
