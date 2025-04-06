@@ -153,7 +153,7 @@
 ✔️ Mejor calidad de código
 ✔️ Validación correcta de funcionalidad
 
-🖥️ Problema: Visualización de vistas Thymeleaf
+### 🖥️ Problema: Visualización de vistas Thymeleaf
 📌 Contexto: Dificultad para acceder a las vistas HTML
 ⚠️ Impacto: No se podían verificar las plantillas creadas
 
