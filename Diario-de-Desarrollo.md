@@ -87,3 +87,27 @@ src/
 3. 🔑 Roles y permisos
 4. 🔄 Sesiones
 
+📅 6 de abril de 2025
+✨ Logros
++ EspacioRepository implementado
++ Métodos de búsqueda personalizados
++ Documentación JavaDoc completa
++ Wiki actualizada
+
+🎯 Completado
++ SCRUM-22: Implementación de EspacioRepository
++ Tests unitarios para repositorio
++ Integración con modelo de datos
+
+📊 Progreso
+- Sprint 2: [████████░░░░░░░░░░░░░░] 33%
+- Repositorios: [██████████████████] 100%
+- Servicios: [░░░░░░░░░░░░░░░░░░░░] 0%
+
+📝 Próximos Pasos
+📦 TareaService
+📦 EspacioService
+🌐 Controladores REST
+🧪 Tests de integración
+
+
