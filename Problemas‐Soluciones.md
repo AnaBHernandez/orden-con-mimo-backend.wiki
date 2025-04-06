@@ -126,16 +126,31 @@
 - ✔️ Build exitoso y tests pasando
 ---
 ### 📊 Problema: Integración de JaCoCo para cobertura
-📌 **Contexto:** Necesidad de verificar cobertura del 70% requerida
-⚠️ **Impacto:** Sin métricas objetivas de calidad
-#### ✅ Solución:
-- 🔧 Configuración de JaCoCo en pom.xml
-- 📊 Definición de reglas de cobertura
-- 📁 Asegurar estructura correcta sin duplicados
-- 🔍 Verificación en /target/site/jacoco/
+🔍 Problema: JaCoCo configuración duplicada
+📌 Contexto: Etiqueta <build> duplicada en pom.xml
+⚠️ Impacto: Error en la construcción del proyecto
+
+✅ Solución:
+🔧 Eliminar etiqueta duplicada
+⚙️ Configurar correctamente en sección plugins
+📊 Verificar generación de informes
 🎯 Resultado:
-- ✔️ Informes detallados de cobertura
-- ✔️ Identificación de áreas para mejorar
-- ✔️ Cumplimiento del requisito >70%
+
+✔️ JaCoCo integrado correctamente
+✔️ Informes de cobertura disponibles
+✔️ 75% de cobertura alcanzada
+🧪 Problema: UnnecessaryStubbingException en tests
+📌 Contexto: Error en tests de EspacioServiceImplTest
+⚠️ Impacto: Tests fallando con error de Mockito
+
+✅ Solución:
+🔍 Eliminación de stubbing innecesario
+✅ Adición de aserciones para variables no utilizadas
+🧹 Limpieza general de código de pruebas
+🎯 Resultado:
+
+✔️ Todos los tests pasando
+✔️ Mejor calidad de código
+✔️ Validación correcta de funcionalidad
 
 
