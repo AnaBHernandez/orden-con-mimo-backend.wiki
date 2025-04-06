@@ -153,4 +153,18 @@
 ✔️ Mejor calidad de código
 ✔️ Validación correcta de funcionalidad
 
+🖥️ Problema: Visualización de vistas Thymeleaf
+📌 Contexto: Dificultad para acceder a las vistas HTML
+⚠️ Impacto: No se podían verificar las plantillas creadas
+
+✅ Solución:
+🔄 Verificación de la ubicación de archivos HTML
+🛠️ Corrección de HomeController con anotaciones adecuadas
+🔓 Configuración de SecurityConfig para permitir acceso
+🎯 Resultado:
+
+✔️ Vistas accesibles desde navegador
+✔️ Diseño de Reino MIMO funcionando
+✔️ Navegación básica implementada
+
 
