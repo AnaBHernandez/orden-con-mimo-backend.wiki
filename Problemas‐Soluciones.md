@@ -111,3 +111,31 @@
 ✔️ Flujo de trabajo consistente
 ✔️ Tests pasando en ambas plataformas
 
+## 🧪 Testing y Calidad de Código
+### 🚨 Problema: Stubbing innecesario en tests Mockito
+📌 **Contexto:** Al ejecutar tests con Mockito, aparecía `UnnecessaryStubbingException`
+⚠️ **Impacto:** Fallos en la ejecución de pruebas y build
+#### ✅ Solución:
+- 🔍 Identificar stubs no utilizados mediante mensajes de error
+- 🗑️ Eliminar configuraciones de mock que no se utilizan
+- ✅ Añadir aserciones para variables declaradas pero no verificadas
+- 🧙‍♂️ Alternativamente, usar `lenient()` o `@MockitoSettings(strictness = Strictness.LENIENT)`
+🎯 Resultado:
+- ✔️ Tests más limpios y mantenibles
+- ✔️ Mejor detección de código no utilizado
+- ✔️ Build exitoso y tests pasando
+---
+### 📊 Problema: Integración de JaCoCo para cobertura
+📌 **Contexto:** Necesidad de verificar cobertura del 70% requerida
+⚠️ **Impacto:** Sin métricas objetivas de calidad
+#### ✅ Solución:
+- 🔧 Configuración de JaCoCo en pom.xml
+- 📊 Definición de reglas de cobertura
+- 📁 Asegurar estructura correcta sin duplicados
+- 🔍 Verificación en /target/site/jacoco/
+🎯 Resultado:
+- ✔️ Informes detallados de cobertura
+- ✔️ Identificación de áreas para mejorar
+- ✔️ Cumplimiento del requisito >70%
+
+
