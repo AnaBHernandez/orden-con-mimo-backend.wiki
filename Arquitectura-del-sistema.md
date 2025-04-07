@@ -1,19 +1,28 @@
 # Arquitectura del sistema 🏗️
-Este documento describe la estructura y organización del sistema.
+Este documento describe la estructura y organización del sistema tras la separación del frontend y backend.
 
-## Estructura del proyecto 📁
+## Estructura global 🌐
 El proyecto se divide en dos repositorios principales:
 
-### Backend (Spring Boot)
-✅ **usuario**: Componentes relacionados con el usuario y tareas
-✅ **security**: Configuración y componentes de seguridad
-✅ **espacio**: Entidades y lógica para gestión de espacios
-✅ **common**: Componentes comunes y utilidades
+1. **Backend (Spring Boot)**: API REST para la gestión de tareas y espacios
+2. **Frontend (HTML/CSS/JS)**: Interfaz de usuario con tema Reino MIMO
 
-### Frontend (HTML/CSS/JavaScript)
-✅ **pages**: Páginas HTML organizadas por funcionalidad
-✅ **assets**: Recursos estáticos (CSS, JS, imágenes)
-✅ **components**: Componentes reutilizables
+## Backend: Estructura del proyecto 📁
+El backend sigue una organización por funcionalidad:
+
+✅ **usuario**: Componentes relacionados con el usuario y tareas
+✅ **espacio**: Entidades y lógica para gestión de espacios
+✅ **seguridad**: Configuración y componentes de seguridad
+✅ **comun**: Componentes comunes y utilidades
+✅ **config**: Configuraciones generales
+
+## Frontend: Estructura del proyecto 📁
+El frontend se organiza de la siguiente manera:
+
+✅ **pages**: Páginas HTML por funcionalidad (tareas, espacios)
+✅ **assets/css**: Estilos y tema del Reino MIMO
+✅ **assets/js**: Lógica JavaScript organizada por funcionalidad
+✅ **assets/img**: Recursos gráficos e iconos
 
 ## Capas de la aplicación 📱
 1. **Capa de presentación** 🎨
@@ -23,15 +32,45 @@ El proyecto se divide en dos repositorios principales:
 2. **Capa de servicio** 💡
    - Implementación de la lógica de negocio
    - Servicios para tareas y espacios
-   - Servicios de seguridad
 
 3. **Capa de persistencia** 💾
    - Repositorios para acceso a datos
    - Entidades JPA
-   - Configuración de base de datos
 
-## Comunicación entre capas 🔄
-- El frontend realiza peticiones HTTP a la API REST del backend
+## Comunicación entre componentes 🔄
+- El frontend realiza peticiones HTTP a los endpoints de la API REST
 - La API REST procesa las peticiones y devuelve respuestas JSON
 - Los servicios implementan la lógica de negocio
-- Los repositorios gestionan la persistencia de datos
+- Los repositorios gestionan la persistencia
+
+## Diagrama de la arquitectura 📊
+Frontend Backend Base de datos
++-------------+ +---------------+ +------------+
+| | | | | |
+| HTML/CSS/JS |<------>| API REST |<------>| H2 |
+| Bootstrap 5 | HTTP | Spring Boot | JPA | (en memoria)|
+| | | | | |
++-------------+ +---------------+ +------------+
+
+
+## Endpoints API 🌐
+El backend expone los siguientes endpoints principales:
+
+### Tareas
+- `GET /api/tareas`: Obtener todas las tareas
+- `GET /api/tareas/{id}`: Obtener una tarea por ID
+- `GET /api/tareas/categoria/{categoria}`: Obtener tareas por categoría MIMO
+- `POST /api/tareas`: Crear una nueva tarea
+- `PUT /api/tareas/{id}`: Actualizar una tarea
+- `DELETE /api/tareas/{id}`: Eliminar una tarea
+- `PATCH /api/tareas/{id}/completar`: Marcar una tarea como completada
+
+### Espacios
+- `GET /api/espacios`: Obtener todos los espacios
+- `GET /api/espacios/{id}`: Obtener un espacio por ID
+- `POST /api/espacios`: Crear un nuevo espacio
+- `PUT /api/espacios/{id}`: Actualizar un espacio
+- `DELETE /api/espacios/{id}`: Eliminar un espacio
+- `GET /api/espacios/{id}/tareas`: Obtener tareas de un espacio
+- `POST /api/espacios/{id}/tareas`: Agregar una tarea a un espacio
+
