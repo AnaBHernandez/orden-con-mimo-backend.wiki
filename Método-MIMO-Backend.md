@@ -1,4 +1,4 @@
-# 📚 Método MIMO
+# 📚 Método MIMO Backend
 
 El método MIMO es un enfoque de organización personal que divide las tareas y actividades en cuatro categorías fundamentales: **Mírate**, **Imagina**, **Muévete** y **Ordena**. Este método proporciona una estructura clara para abordar diferentes tipos de actividades, facilitando la organización y priorización.
 
@@ -17,7 +17,7 @@ Este método proporciona una estructura clara para abordar diferentes tipos de a
 
 ---
 
-## 📚 Las cuatro categorías MIMO
+## 📚 Las cuatro categorías MIMO Backend
 
 ### 1. 👁️ Mírate
 
