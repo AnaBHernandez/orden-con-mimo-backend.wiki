@@ -5,7 +5,7 @@
 ## 🌟 Contenido de la Wiki
 
 ## 📑 Visión General
-### [Visión General del Proyecto](https://github.com/AnaBHernandez/orden-con-mimo/wiki/Visi%C3%B3n-General-del-Proyecto)
+### [Visión General del Proyecto](https://github.com/AnaBHernandez/orden-con-mimo-backend/wiki/Visi%C3%B3n-General-del-Proyecto-Backend)
 ### [Método MIMO](https://github.com/AnaBHernandez/orden-con-mimo-backend/wiki/M%C3%A9todo-MIMO-Backend)
 
 ## 🛠️ Documentación Técnica
