@@ -1,4 +1,4 @@
-# Organización en Jira 📋
+# Organización en Jira Backend📋
 En este proyecto utilizamos Jira como herramienta de gestión para planificar, organizar y hacer seguimiento de las tareas. Esta página detalla cómo está estructurado nuestro espacio de trabajo en Jira.
 
 ## Estructura general 📊
