@@ -3,9 +3,9 @@
 ## ¡Descubre toda la documentación sobre el proyecto **Orden con MIMO**, una aplicación basada en el método MIMO: **Mírate, Imagina, Muévete, Ordena**.
 
 ## 📌 Objetivo del Proyecto
-### Ayudar a los usuarios a gestionar tareas y espacios físicos de manera eficiente.
+# Bienvenido a la Wiki Oficial del Proyecto Orden con MIMO 📚
 
-## 🌟 Contenido de la Wiki
+## Bienvenido a la documentación oficial del frontend de **Orden con MIMO**, una aplicación de organización personal basada en el método MIMO (Mírate, Imagina, Muévete, Ordena) con temática de reino fantástico.**.
 
 ## 📑 Visión General
 ### [Visión General del Proyecto](https://github.com/AnaBHernandez/orden-con-mimo/wiki/Visi%C3%B3n-General-del-Proyecto)
