@@ -1,4 +1,4 @@
-# 🏗️ Arquitectura del Sistema
+# 🏗️ Arquitectura del Sistema backend
 
 Este documento describe la estructura y organización del sistema tras la separación de los componentes backend.
 
