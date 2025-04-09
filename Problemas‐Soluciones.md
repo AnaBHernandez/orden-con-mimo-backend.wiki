@@ -129,6 +129,7 @@
 ### 📊 Problema: Integración de JaCoCo para cobertura
 📌 **Contexto:** Necesidad de verificar cobertura del 70% requerida
 ⚠️ **Impacto:** Sin métricas objetivas de calidad
+
 #### ✅ Solución:
 - 🔧 Configuración de JaCoCo en pom.xml
 - 📊 Definición de reglas de cobertura
@@ -140,91 +141,91 @@
 - ✔️ Cumplimiento del requisito >70%
 
 🚀 Problemas y Soluciones
-🔄 Restructuración del Proyecto
-❌ Problema: Cambio de Arquitectura de Proyecto
-📌 Contexto: Necesidad de migrar de una arquitectura monolítica con Thymeleaf a una separación frontend-backend.
-⚠️ Impacto: Estructura del proyecto desorganizada y necesidad de replanificar.
+- 🔄 Restructuración del Proyecto
+- ❌ Problema: Cambio de Arquitectura de Proyecto
+- 📌 Contexto: Necesidad de migrar de una arquitectura monolítica con Thymeleaf a una separación frontend-backend.
+- ⚠️ Impacto: Estructura del proyecto desorganizada y necesidad de replanificar.
 
-✅ Solución:
-🔄 Eliminación y recreación del proyecto en Jira
-🧩 Reorganización de tareas por componentes funcionales
-📝 Creación de nueva documentación de arquitectura
-🔍 Revisión de dependencias entre tareas
+#### ✅ Solución:
+- 🔄 Eliminación y recreación del proyecto en Jira
+- 🧩 Reorganización de tareas por componentes funcionales
+- 📝 Creación de nueva documentación de arquitectura
+- 🔍 Revisión de dependencias entre tareas
+- 🎯 Resultado:
+- ✔️ Estructura más clara y mantenible
+- ✔️ Mejor visibilidad del progreso del proyecto
+- ✔️ Adaptación exitosa a los nuevos requisitos arquitectónicos
+- ❌ Problema: Renombrado del Repositorio Git
+- 📌 Contexto: Necesidad de cambiar el nombre del repositorio para reflejar la nueva estructura.
+- ⚠️ Impacto: Problemas con URLs y referencias remotas.
+
+#### ✅ Solución:
+- 🔄 Cambio de nombre en la plataforma GitHub
+- 🔗 Actualización de URL remota en repositorio local
+- 📋 Asegurar la sincronización de cambios locales
+- 📝 Actualización de referencias en documentación
 🎯 Resultado:
-✔️ Estructura más clara y mantenible
-✔️ Mejor visibilidad del progreso del proyecto
-✔️ Adaptación exitosa a los nuevos requisitos arquitectónicos
-❌ Problema: Renombrado del Repositorio Git
-📌 Contexto: Necesidad de cambiar el nombre del repositorio para reflejar la nueva estructura.
-⚠️ Impacto: Problemas con URLs y referencias remotas.
+- ✔️ Repositorio correctamente renombrado
+- ✔️ Sincronización exitosa de cambios
+- ✔️ Coherencia entre nomenclatura y arquitectura
+- 📊 Gestión del Proyecto
+- ❌ Problema: Pérdida de Cronograma
+- 📌 Contexto: Al recrear el proyecto en Jira, se perdió el cronograma original.
+- ⚠️ Impacto: Incertidumbre sobre plazos y entregables.
 
-✅ Solución:
-🔄 Cambio de nombre en la plataforma GitHub
-🔗 Actualización de URL remota en repositorio local
-📋 Asegurar la sincronización de cambios locales
-📝 Actualización de referencias en documentación
+#### ✅ Solución:
+- 📅 Creación de una nueva estructura de sprints
+- 🔄 Ajuste de fechas considerando el tiempo perdido
+- 📋 Replanificación de tareas con nuevas dependencias
+- 📊 Documentación del nuevo cronograma
 🎯 Resultado:
-✔️ Repositorio correctamente renombrado
-✔️ Sincronización exitosa de cambios
-✔️ Coherencia entre nomenclatura y arquitectura
-📊 Gestión del Proyecto
-❌ Problema: Pérdida de Cronograma
-📌 Contexto: Al recrear el proyecto en Jira, se perdió el cronograma original.
-⚠️ Impacto: Incertidumbre sobre plazos y entregables.
+- ✔️ Cronograma actualizado y realista
+- ✔️ Visibilidad clara de los plazos
+- ✔️ Mejor seguimiento del progreso
+- ❌ Problema: Inconsistencia en la Documentación
+- 📌 Contexto: Documentación desactualizada tras los cambios arquitectónicos.
+- ⚠️ Impacto: Confusión sobre la estructura y funcionamiento del sistema.
 
-✅ Solución:
-📅 Creación de una nueva estructura de sprints
-🔄 Ajuste de fechas considerando el tiempo perdido
-📋 Replanificación de tareas con nuevas dependencias
-📊 Documentación del nuevo cronograma
-🎯 Resultado:
-✔️ Cronograma actualizado y realista
-✔️ Visibilidad clara de los plazos
-✔️ Mejor seguimiento del progreso
-❌ Problema: Inconsistencia en la Documentación
-📌 Contexto: Documentación desactualizada tras los cambios arquitectónicos.
-⚠️ Impacto: Confusión sobre la estructura y funcionamiento del sistema.
+#### ✅ Solución:
+- 📝 Actualización completa del README
+- 🏗️ Creación de documentación específica de arquitectura
+- 🔄 Migración de la documentación a formato Markdown
+- 🔗 Enlaces entre documentos para mejor navegación
+- 🎯 Resultado:
+- ✔️ Documentación coherente con la arquitectura actual
+- ✔️ Mejor comprensión del sistema para nuevos desarrolladores
+- ✔️ Mayor facilidad de mantenimiento
+- 🖥️ Implementación Técnica
+- ❌ Problema: Comunicación Frontend-Backend
+- 📌 Contexto: Necesidad de configurar CORS para permitir comunicación entre frontend y backend separados.
+- ⚠️ Impacto: Errores de acceso y problemas de integración.
 
-✅ Solución:
-📝 Actualización completa del README
-🏗️ Creación de documentación específica de arquitectura
-🔄 Migración de la documentación a formato Markdown
-🔗 Enlaces entre documentos para mejor navegación
-🎯 Resultado:
-✔️ Documentación coherente con la arquitectura actual
-✔️ Mejor comprensión del sistema para nuevos desarrolladores
-✔️ Mayor facilidad de mantenimiento
-🖥️ Implementación Técnica
-❌ Problema: Comunicación Frontend-Backend
-📌 Contexto: Necesidad de configurar CORS para permitir comunicación entre frontend y backend separados.
-⚠️ Impacto: Errores de acceso y problemas de integración.
+#### ✅ Solución:
+- ⚙️ Implementación de CorsConfig en el backend
+- 🔐 Configuración específica para orígenes permitidos
+- 🧪 Pruebas exhaustivas de comunicación
+- 📝 Documentación del mecanismo de comunicación
+- 🎯 Resultado:
+- ✔️ Comunicación correcta entre componentes
+- ✔️ Seguridad mantenida con configuración adecuada
+- ✔️ Base sólida para integración frontend-backend
+- ❌ Problema: Transformación de Controladores Thymeleaf a REST
+- 📌 Contexto: Necesidad de convertir controladores MVC a controladores REST.
+- ⚠️ Impacto: Cambios significativos en la lógica de controladores.
 
-✅ Solución:
-⚙️ Implementación de CorsConfig en el backend
-🔐 Configuración específica para orígenes permitidos
-🧪 Pruebas exhaustivas de comunicación
-📝 Documentación del mecanismo de comunicación
-🎯 Resultado:
-✔️ Comunicación correcta entre componentes
-✔️ Seguridad mantenida con configuración adecuada
-✔️ Base sólida para integración frontend-backend
-❌ Problema: Transformación de Controladores Thymeleaf a REST
-📌 Contexto: Necesidad de convertir controladores MVC a controladores REST.
-⚠️ Impacto: Cambios significativos en la lógica de controladores.
+#### ✅ Solución:
+- 🔄 Creación de nuevos controladores con anotación @RestController
+- 📊 Estructura de respuestas JSON coherente
+- 🧪 Tests de integración para validar endpoints
+- 📝 Documentación clara de la API
+- 🎯 Resultado:
+- ✔️ API REST funcional y bien estructurada
+- ✔️ Separación clara entre backend y frontend
+- ✔️ Mayor flexibilidad para futuras integraciones
 
-✅ Solución:
-🔄 Creación de nuevos controladores con anotación @RestController
-📊 Estructura de respuestas JSON coherente
-🧪 Tests de integración para validar endpoints
-📝 Documentación clara de la API
-🎯 Resultado:
-✔️ API REST funcional y bien estructurada
-✔️ Separación clara entre backend y frontend
-✔️ Mayor flexibilidad para futuras integraciones
-
-📚 Lecciones Aprendidas
-📚Planificación arquitectónica anticipada: Definir claramente la arquitectura antes de comenzar el desarrollo para evitar cambios estructurales profundos
-📚Control de versiones temprano: Establecer el repositorio Git con la estructura correcta desde el inicio del proyecto
-📚Documentación continua: Actualizar la documentación en paralelo a los cambios de código para mantener la coherencia.
-📚Gestión ágil del cambio: Adaptar la metodología y herramientas para responder rápidamente a cambios de requisitos
-📚Pruebas de integración temprana: Validar la comunicación entre componentes desde las fases iniciales del desarrollo
+#### 📚 Lecciones Aprendidas
+#### 📚Planificación arquitectónica anticipada: Definir claramente la arquitectura antes de comenzar el desarrollo para evitar cambios estructurales profundos
+#### 📚Control de versiones temprano: Establecer el repositorio Git con la estructura correcta desde el inicio del proyecto
+#### 📚Documentación continua: Actualizar la documentación en paralelo a los cambios de código para mantener la coherencia.
+#### 📚Gestión ágil del cambio: Adaptar la metodología y herramientas para responder rápidamente a cambios de requisitos
+#### 📚Pruebas de integración temprana: Validar la comunicación entre componentes desde las fases iniciales del desarrollo
