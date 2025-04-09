@@ -1,6 +1,6 @@
 # 🏗️ Arquitectura del Sistema
 
-Este documento describe la estructura y organización del sistema tras la separación de los componentes frontend y backend.
+Este documento describe la estructura y organización del sistema tras la separación de los componentes backend.
 
 ---
 
