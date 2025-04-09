@@ -1,4 +1,4 @@
-# 📘 Diario de Desarrollo
+# 📘 Diario de Desarrollo Backend
 
 ## 📅 31 de marzo de 2025
 ### ✨ Logros del Día
