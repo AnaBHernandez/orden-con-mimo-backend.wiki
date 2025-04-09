@@ -12,7 +12,7 @@
 ### [Arquitectura del Sistema](https://github.com/AnaBHernandez/orden-con-mimo-backend/wiki/Arquitectura-del-sistema-Backend)
 
 ## 📊 Gestión del Proyecto
-### [Organización en Jira](https://github.com/AnaBHernandez/orden-con-mimo-backend/wiki/Jira)
+### [Organización en Jira](https://github.com/AnaBHernandez/orden-con-mimo-backend/wiki/Jira-Backend)
 
 ## 📝 Seguimiento
 ### [Diario de Desarrollo](https://github.com/AnaBHernandez/orden-con-mimo/wiki/Diario-de-Desarrolhttps://github.com/AnaBHernandez/orden-con-mimo-backend/wiki/Diario-de-Desarrollo-Backend)
