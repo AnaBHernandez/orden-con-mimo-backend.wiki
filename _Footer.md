@@ -15,5 +15,5 @@
 ### [Organización en Jira](https://github.com/AnaBHernandez/orden-con-mimo-backend/wiki/Jira-Backend)
 
 ## 📝 Seguimiento
-### [Diario de Desarrollo](https://github.com/AnaBHernandez/orden-con-mimo/wiki/Diario-de-Desarrolhttps://github.com/AnaBHernandez/orden-con-mimo-backend/wiki/Diario-de-Desarrollo-Backend)
+### [Diario de Desarrollo](https://github.com/AnaBHernandez/orden-con-mimo-backend/wiki/Diario-de-Desarrollo-Backend)
 ### [Problemas y Soluciones](https://github.com/AnaBHernandez/orden-con-mimo-backend/wiki/Problemas%E2%80%90Soluciones-Backend)
