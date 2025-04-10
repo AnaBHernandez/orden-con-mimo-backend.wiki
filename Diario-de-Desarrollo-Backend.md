@@ -49,10 +49,13 @@ src/
 + Wiki completa
 ```
 
+
 ### 📊 Progreso
+```
 - Sprint 1: [███████████████░░░░░] 75%
 - Config: [████████████████████] 100%
 - Entidades: [███████████░░░░░░░] 57%
+```
 
 ## 📅 3 de abril de 2025
 ### ✨ Logros
@@ -78,8 +81,11 @@ src/
 + Migración a Replit exitosa
 ```
 
+
 ### 📊 Estado Sprint 2
+```
 - [██████░░░░░░░░░░░░░░░░] 25%
+```
 
 ### 📝 Próximos Pasos
 1. 👤 UserDetailsService
@@ -134,14 +140,15 @@ SCRUM-17: Configuración de JaCoCo
 SCRUM-18: Mejora de HomeController
 SCRUM-19: Vistas con temática Reino de MIMO
 
-
 ### 📊 Progreso
+```
 - Sprint 2: [██████████████░░░░░] 75%
 - Repositorios: [██████████████████] 100%
 - Servicios: [██████████░░░░░░░░░░] 100%
 - Vistas básicas: [████████████████] 80%
 - Tests unitarios: [████████████████] 80%
 - Cobertura de código: ~75%
+```
 
 ### 📝 Próximos Pasos
 📦 Implementar controladores REST
@@ -149,17 +156,19 @@ SCRUM-19: Vistas con temática Reino de MIMO
 🌐 Implementar manejo de formularios
 🔐 Finalizar configuración de seguridad
 
+
 📊 Progreso
+```
 - OCM-12 (TareaRestController): [████████████████████] 100%
 - OCM-13 (EspacioRestController): [████████████████████] 100%
 - OCM-14 (Configuración CORS): [████████████████████] 100%
 - OCM-15 (Estructura Frontend): [████████████████████] 100%
 - OCM-16 (Tema Reino MIMO): [█████████░░░░░░░░░░░] 50%
 - OCM-17 (Comunicación API): [░░░░░░░░░░░░░░░░░░░░] 0%
+```
 
 ### 📝 Próximos Pasos
 🎨 Completar implementación del tema Reino MIMO en frontend (OCM-16)
 🔄 Implementar comunicación frontend-backend (OCM-17)
 📱 Desarrollar interfaces de gestión de tareas
 📱 Desarrollar interfaces de gestión de espacios
-
