@@ -66,8 +66,77 @@ El frontend se estructura de la siguiente manera:
 
 ## 📊 Diagrama de Arquitectura
 
-Frontend Backend Base de Datos +-------------+ +---------------+ +------------------+ | HTML/CSS/JS |<--> | API REST |<--> | H2 (en memoria) | | Bootstrap 5 |HTTP| Spring Boot |JPA | | +-------------+ +---------------+ +------------------+
+```
+## 📊 Diagrama de Arquitectura
++---------------------+         +---------------------+         +------------------+
+|    FRONTEND         |         |     BACKEND         |         |    BASE DATOS    |
+| (Puerto 8081)       |  HTTP   | (Puerto 8080)       |  JPA    |                  |
++---------------------+         +---------------------+         +------------------+
+| Thymeleaf Templates | <-----> |    API REST         | <-----> | H2 (en memoria)  |
+| HTML/CSS            |  REST   |    Spring Boot      |         |                  |
+| JavaScript          |         |    Controladores    |         |                  |
+| Bootstrap           |         |    Servicios        |         |                  |
++---------------------+         +---------------------+         +------------------+
+```
+```
+## 📊 Diagrama de Arquitectura del Backend
++------------------------------------------+
+|            BACKEND (Puerto 8080)         |
++------------------------------------------+
+|                                          |
+| +------------------+                     |
+| |   API REST       |                     |
+| |                  |                     |
+| | +-------------+  |                     |
+| | | Endpoints   |  |                     |
+| | | - /tareas   |  |                     |
+| | | - /espacios |  |                     |
+| | +-------------+  |                     |
+| +--------+---------+                     |
+|          |                               |
+|          v                               |
+| +------------------+                     |
+| | Controladores    |                     |
+| |                  |                     |
+| | - TareaController|                     |
+| | - EspacioController                    |
+| +--------+---------+                     |
+|          |                               |
+|          v                               |
+| +------------------+                     |
+| | Servicios        |                     |
+| |                  |                     |
+| | - TareaService   |                     |
+| | - EspacioService |                     |
+| +--------+---------+                     |
+|          |                               |
+|          v                               |
+| +------------------+                     |
+| | Repositorios     |                     |
+| |                  |                     |
+| | - TareaRepository|                     |
+| | - EspacioRepository                    |
+| +--------+---------+                     |
+|          |                               |
+|          v                               |
+| +------------------+     +-------------+ |
+| | Entidades        |     | Base Datos  | |
+| |                  |<--->| H2 (memoria)| |
+| | - Tarea          |     +-------------+ |
+| | - Espacio        |                     |
+| | - CategoriaMIMO  |                     |
+| +------------------+                     |
+|                                          |
++------------------+---------------------+-+
+                   |                     |
+                   |      CORS Config    |
+                   v                     v
+         +------------------+    +------------------+
+         | Puerto 8081      |    | Peticiones HTTP  |
+         | (Frontend)       |    | externas         |
+         +------------------+    +------------------+
 
+```
 ---
 
 ## 🌐 Endpoints de la API
