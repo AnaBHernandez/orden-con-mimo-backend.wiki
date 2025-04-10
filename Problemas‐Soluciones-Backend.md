@@ -1,5 +1,5 @@
 # 🚀 Problemas y Soluciones Backend
-
+---
 ## 🛠️ Organización y Configuración  
 
 ### ❌ Problema: Git no reconoce carpetas vacías  
@@ -11,7 +11,6 @@
 - ✔️ Documentación de la convención
 
 ---
-
 ### 📉 Problema: Documentación en Confluence
 📌 **Contexto:** Limitaciones en versión gratuita de Confluence
 ⚠️ **Impacto:** Documentación no centralizada
@@ -27,7 +26,6 @@
 - ✔️ Control de versiones
 
 ---
-
 ### 🗂️ Problema: Organización de Jira  
 📌 **Contexto:** Confusión en estructura
 ⚠️ **Impacto:** Dificultad en seguimiento
@@ -44,7 +42,6 @@
 - ✔️ Organización coherente
 
 ---
-
 ## 🧑‍💻 Implementación de Entidades  
 
 ### 🛑 Problema: Acentos en enumerados Java  
@@ -57,13 +54,12 @@
 - 🔍 Método `getDisplayName()`  
 - ✍️ Override `toString()`  
 
-🎯 Resultado:
+#### 🎯 Resultado:
 - ✔️ Categorías correctas
 - ✔️ Fidelidad MIMO
 - ✔️ Código compatible
 
 ---
-
 ## 🖥️ Base de Datos y Persistencia  
 
 ### 🔑 Problema: Relación bidireccional  
@@ -76,13 +72,12 @@
 - Cascade y orphanRemoval
 - FetchType.LAZY
 
-🎯 Resultado:
+#### 🎯 Resultado:
 - ✔️ Integridad mantenida
 - ✔️ Persistencia correcta
 - ✔️ Tests exitosos
 
 ---
-
 ### 🔄 Problema: Acceso H2 Console  
 📌 **Contexto:** Bloqueo por Spring Security  
 ⚠️ **Impacto:** Verificación impedida  
@@ -92,11 +87,12 @@
 - Desactivación CSRF
 - Ajuste frameOptions
 
-🎯 Resultado:
+#### 🎯 Resultado:
 - ✔️ Acceso exitoso
 - ✔️ Verificación posible
 - ✔️ Mejor desarrollo
 
+---
 ### 🔄 Problema: Configuración del entorno entre Replit y VS Code
 📌 **Contexto:** Necesidad de mantener el proyecto funcionando tanto en Replit como en VS Code.
 ⚠️ **Impacto:** Diferencias en la configuración y comportamiento entre ambos entornos.
@@ -106,25 +102,28 @@
 - ⚙️ Ajuste de `application.properties` para funcionar en ambos entornos
 - 📝 Documentación de las diferencias y configuraciones necesarias
 
-🎯 Resultado:
+#### 🎯 Resultado:
 ✔️ Proyecto ejecutándose correctamente en ambos entornos
 ✔️ Flujo de trabajo consistente
 ✔️ Tests pasando en ambas plataformas
 
-
+---
 ## 🧪 Testing y Calidad de Código
 ### 🚨 Problema: Stubbing innecesario en tests Mockito
 📌 **Contexto:** Al ejecutar tests con Mockito, aparecía `UnnecessaryStubbingException`
 ⚠️ **Impacto:** Fallos en la ejecución de pruebas y build
+
 #### ✅ Solución:
 - 🔍 Identificar stubs no utilizados mediante mensajes de error
 - 🗑️ Eliminar configuraciones de mock que no se utilizan
 - ✅ Añadir aserciones para variables declaradas pero no verificadas
 - 🧙‍♂️ Alternativamente, usar `lenient()` o `@MockitoSettings(strictness = Strictness.LENIENT)`
-🎯 Resultado:
+
+#### 🎯 Resultado:
 - ✔️ Tests más limpios y mantenibles
 - ✔️ Mejor detección de código no utilizado
 - ✔️ Build exitoso y tests pasando
+
 ---
 ### 📊 Problema: Integración de JaCoCo para cobertura
 📌 **Contexto:** Necesidad de verificar cobertura del 70% requerida
@@ -135,12 +134,14 @@
 - 📊 Definición de reglas de cobertura
 - 📁 Asegurar estructura correcta sin duplicados
 - 🔍 Verificación en /target/site/jacoco/
-🎯 Resultado:
+
+#### 🎯 Resultado:
 - ✔️ Informes detallados de cobertura
 - ✔️ Identificación de áreas para mejorar
 - ✔️ Cumplimiento del requisito >70%
 
-🚀 Problemas y Soluciones
+---
+### 🚀 Problemas y Soluciones
 - 🔄 Restructuración del Proyecto
 - ❌ Problema: Cambio de Arquitectura de Proyecto
 - 📌 Contexto: Necesidad de migrar de una arquitectura monolítica con Thymeleaf a una separación frontend-backend.
@@ -151,7 +152,8 @@
 - 🧩 Reorganización de tareas por componentes funcionales
 - 📝 Creación de nueva documentación de arquitectura
 - 🔍 Revisión de dependencias entre tareas
-- 🎯 Resultado:
+
+#### 🎯 Resultado:
 - ✔️ Estructura más clara y mantenible
 - ✔️ Mejor visibilidad del progreso del proyecto
 - ✔️ Adaptación exitosa a los nuevos requisitos arquitectónicos
@@ -164,7 +166,8 @@
 - 🔗 Actualización de URL remota en repositorio local
 - 📋 Asegurar la sincronización de cambios locales
 - 📝 Actualización de referencias en documentación
-🎯 Resultado:
+
+#### 🎯 Resultado:
 - ✔️ Repositorio correctamente renombrado
 - ✔️ Sincronización exitosa de cambios
 - ✔️ Coherencia entre nomenclatura y arquitectura
@@ -178,7 +181,8 @@
 - 🔄 Ajuste de fechas considerando el tiempo perdido
 - 📋 Replanificación de tareas con nuevas dependencias
 - 📊 Documentación del nuevo cronograma
-🎯 Resultado:
+
+#### 🎯 Resultado:
 - ✔️ Cronograma actualizado y realista
 - ✔️ Visibilidad clara de los plazos
 - ✔️ Mejor seguimiento del progreso
@@ -191,7 +195,8 @@
 - 🏗️ Creación de documentación específica de arquitectura
 - 🔄 Migración de la documentación a formato Markdown
 - 🔗 Enlaces entre documentos para mejor navegación
-- 🎯 Resultado:
+
+#### 🎯 Resultado:
 - ✔️ Documentación coherente con la arquitectura actual
 - ✔️ Mejor comprensión del sistema para nuevos desarrolladores
 - ✔️ Mayor facilidad de mantenimiento
@@ -205,7 +210,8 @@
 - 🔐 Configuración específica para orígenes permitidos
 - 🧪 Pruebas exhaustivas de comunicación
 - 📝 Documentación del mecanismo de comunicación
-- 🎯 Resultado:
+
+#### 🎯 Resultado:
 - ✔️ Comunicación correcta entre componentes
 - ✔️ Seguridad mantenida con configuración adecuada
 - ✔️ Base sólida para integración frontend-backend
@@ -218,11 +224,13 @@
 - 📊 Estructura de respuestas JSON coherente
 - 🧪 Tests de integración para validar endpoints
 - 📝 Documentación clara de la API
-- 🎯 Resultado:
+
+#### 🎯 Resultado:
 - ✔️ API REST funcional y bien estructurada
 - ✔️ Separación clara entre backend y frontend
 - ✔️ Mayor flexibilidad para futuras integraciones
 
+---
 #### 📚 Lecciones Aprendidas
 #### 📚Planificación arquitectónica anticipada: Definir claramente la arquitectura antes de comenzar el desarrollo para evitar cambios estructurales profundos
 #### 📚Control de versiones temprano: Establecer el repositorio Git con la estructura correcta desde el inicio del proyecto
