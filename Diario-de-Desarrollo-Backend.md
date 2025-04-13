@@ -172,3 +172,38 @@ SCRUM-19: Vistas con temática Reino de MIMO
 🔄 Implementar comunicación frontend-backend (OCM-17)
 📱 Desarrollar interfaces de gestión de tareas
 📱 Desarrollar interfaces de gestión de espacios
+
+## 📅 12 de abril de 2025
+### ✨ Logros del Día
++ Cobertura de pruebas de TareaRestController aumentada de 24% a 100%
++ Cobertura de pruebas de EspacioService aumentada de 27% a 76.47%
++ Implementación completa de TareaService finalizada (OCM-10)
++ Implementación completa de EspacioService finalizada (OCM-11)
++ Configuración de comunicación con API finalizada (OCM-17)
++ Corrección de errores en tests (setTitulo/getNombre)
++ Solución del problema MissingMethodInvocationException en Mockito
++ Documentación de problemas y soluciones actualizada
++ Alcanzada cobertura general del backend >75%
+
+### 🧪 Tests Implementados
++ Tests para actualización de tareas (PUT)
++ Tests para eliminación de tareas (DELETE)
++ Tests para toggle-completada de tareas
++ Tests para métodos EspacioService (obtenerTareasDeEspacio, agregarTareaAEspacio, etc.)
++ Manejo de casos de éxito y error en todos los endpoints
+
+### 🔧 Problemas Resueltos
++ Inconsistencia entre nombres de métodos en modelo de Tarea (getTitulo/getNombre)
++ Error en Mockito por intentar hacer stub de objetos no mockeados
++ Estructura correcta para comunicación frontend-backend
++ Configuración CORS para permitir peticiones entre aplicaciones
+
+### 📊 Progreso
+```
+OCM-10 (TareaService): [████████████████████] 100% (FINALIZADA)
+OCM-11 (EspacioService): [████████████████████] 100% (FINALIZADA)
+OCM-17 (Comunicación API): [████████████████████] 100% (FINALIZADA)
+Cobertura de código backend: ~75.47%
+Cobertura de TareaRestController: 100%
+Cobertura de EspacioService: 76.47%
+```
