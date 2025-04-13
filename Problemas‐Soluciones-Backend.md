@@ -237,3 +237,91 @@
 #### 📚Documentación continua: Actualizar la documentación en paralelo a los cambios de código para mantener la coherencia.
 #### 📚Gestión ágil del cambio: Adaptar la metodología y herramientas para responder rápidamente a cambios de requisitos
 #### 📚Pruebas de integración temprana: Validar la comunicación entre componentes desde las fases iniciales del desarrollo
+
+### 🧪 Problema: Error en tests de EspacioServiceTest
+📌 **Contexto:** Al implementar pruebas para EspacioService, aparecían errores porque los métodos getTitulo() y setTitulo() estaban siendo utilizados en lugar de getNombre() y setNombre().
+⚠️ **Impacto:** Tests fallando y bloqueando la verificación de funcionalidades clave.
+
+#### ✅ Solución:
+- Identificación de inconsistencias entre nombres de métodos en las clases de modelos (Tarea)
+- Corrección de los métodos en tests (setTitulo/getTitulo → setNombre/getNombre)
+- Estandarización de nomenclatura en todas las pruebas
+- Verificación de coherencia con la implementación real
+
+#### 🎯 Resultado:
+✔️ Tests ejecutándose correctamente
+✔️ Aumento de cobertura de 27% a 76.47%
+✔️ Código más mantenible y coherente
+
+### 🧪 Problema: MissingMethodInvocationException en Mockito
+📌 **Contexto:** Al intentar configurar mocks en EspacioServiceTest, aparecía el error MissingMethodInvocationException cuando se intentaba hacer when(espacio1.getTareas()).thenReturn(tareas).
+⚠️ **Impacto:** Los tests fallaban con mensajes confusos y no se podía aumentar la cobertura.
+
+### ✅ Solución:
+- Identificación del problema: espacio1 no era un mock sino un objeto real
+- Creación de mock específico para el test en cuestión:
+- ✔️ Espacio espacioMock = mock(Espacio.class);
+- ✔️ when(espacioRepository.findById(1L)).thenReturn(Optional.of(espacioMock));
+- ✔️ when(espacioMock.getTareas()).thenReturn(tareas);
+
+### 🧪 Problema: Reestructuración del enfoque de pruebas para mantener objetos reales y mocks claramente separados
+#### Resultado:
+- Tests estables y sin excepciones de Mockito
+- Mayor claridad en la estructura de pruebas
+- Mejor mantenibilidad del código de test
+- Problema: Cobertura incompleta en TareaRestController
+- Contexto: El controlador TareaRestController solo tenía 24% de cobertura, muy lejos del 70% requerido.
+- Impacto: Riesgo de funcionalidades no probadas en APIs críticas.
+
+#### ✅ Solución:
+- 📊 Análisis de métodos no cubiertos (PUT, DELETE, toggle-completada)
+- 🧪 Implementación de tests para todos los endpoints:
+- ✔️ Pruebas de actualización de tareas
+- ✔️ Pruebas de eliminación de tareas
+- ✔️ Pruebas de toggle-completada
+- 🔍 Pruebas de casos de éxito y error (NOT_FOUND)
+- 📝 Asegurar que todos los caminos lógicos estén probados
+
+#### 🎯 Resultado:
+- Aumento de cobertura del 24% al 100%
+- Mayor confianza en la funcionalidad del API
+- Documentación implícita del comportamiento esperado
+- Problema: Integración entre frontend y backend
+- Contexto: Necesidad de conectar las vistas con la API REST en servidores separados (puertos 8080 y 8081).
+- Impacto: Imposibilidad de mostrar y manipular datos desde el frontend.
+
+#### ✅ Solución:
+- 🔧 Configuración de CORS en el backend para permitir peticiones desde localhost:8081
+- 📝 Implementación de servicio JavaScript para comunicación con APIs
+- 🎨 Aplicación correcta del tema Reino MIMO en la UI
+- 🔄 Gestión de estados de carga y errores en la interfaz
+
+#### 🎯 Resultado:
+- ✔️ Comunicación fluida entre frontend y backend
+- ✔️ Experiencia de usuario coherente con el tema Reino MIMO
+- ✔️ Manejo adecuado de estados y errores
+
+### 🧪 Problema: Mantenimiento de coherencia en nombres de métodos
+📌 **Contexto**: Inconsistencia entre nombres de métodos en interfaces (find, obtener) y sus implementaciones.
+⚠️ **Impacto**: Confusión, errores y dificultad en el mantenimiento.
+
+#### ✅ Solución:
+- 📋 Auditoría completa de interfaces y clases
+- 🔄 Estandarización de nomenclatura:
+- 📌 Métodos find en repositorios
+- 📆 Nombres consistentes entre interfaces e implementaciones
+- 📝 Actualización de todos los tests y llamadas
+- 🔍 Revisión cruzada para asegurar coherencia
+- 🎯 Resultado:
+- ✔️ Código más legible y mantenible
+- ✔️ Reducción de errores por confusión
+- ✔️ Mayor consistencia en toda la base de código
+
+---
+#### 📚 Lecciones Aprendidas
+#### 📚 Estandarización temprana: Establecer convenciones de nomenclatura al inicio del proyecto para evitar inconsistencias.
+#### 📚 Pruebas continuas: Implementar tests desde el principio, no como un paso final, para detectar problemas temprano.
+#### 📚 Claridad en mocks: Mantener una clara separación entre objetos reales y mocks en pruebas para evitar confusiones.
+#### 📚 Pruebas completas: Asegurar que todos los caminos de código estén cubiertos, considerando tanto éxitos como errores.
+#### 📚 Diseño frontend-backend: Planificar la comunicación entre capas desde el principio para evitar problemas de integración.
+
