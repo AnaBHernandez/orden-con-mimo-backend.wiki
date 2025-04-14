@@ -325,3 +325,36 @@
 #### 📚 Pruebas completas: Asegurar que todos los caminos de código estén cubiertos, considerando tanto éxitos como errores.
 #### 📚 Diseño frontend-backend: Planificar la comunicación entre capas desde el principio para evitar problemas de integración.
 
+### 🚨 Problema: Error al crear tareas desde la interfaz websim.ai
+📌 **Contexto**: Al implementar la interfaz alternativa con websim.ai, las peticiones para crear tareas fallaban con el error "Failed to fetch".
+⚠️ **Impacto**: Imposibilidad de utilizar la funcionalidad principal de creación de tareas desde la versión alternativa.
+
+#### 🎯 Solución:
+🔍 **Diagnóstico de comunicación entre componentes**
+- ✔️ Identificación de conflicto en WebsimController.java que capturaba solicitudes /api/tareas
+- ✔️ Detección de falta de asignación de usuario en tareas nuevas
+- ✔️ Corrección de configuración de puertos (8082 en backend, 8081 en frontend)
+
+🔧 **Implementación**:
+- ✔️ Modificación de TareaRestController.java para asignar usuario por defecto:
+```
+@PostMapping
+public ResponseEntity<Tarea> createTarea(@RequestBody Tarea tarea) {
+    // Si no tiene usuario asignado, asignar el usuario predeterminado (id=1)
+    if (tarea.getUsuario() == null) {
+        Usuario usuarioPredeterminado = new Usuario();
+        usuarioPredeterminado.setId(1L);
+        tarea.setUsuario(usuarioPredeterminado);
+    }
+    
+    Tarea nuevaTarea = tareaService.save(tarea);
+    return ResponseEntity.status(HttpStatus.CREATED).body(nuevaTarea);
+}
+```
+- ✔️ Corrección de URLs de referencia al backend en ambiente de desarrollo
+### 🎯 Resultado:
+- ✔️ Creación exitosa de tareas desde websim.ai
+- ✔️ Mayor robustez en el manejo de datos incompletos
+- ✔️ Comunicación efectiva entre componentes separados (frontend-backend)
+- ✔️ Solución que respeta el modelo de datos y relaciones de la aplicación
+
