@@ -207,3 +207,57 @@ Cobertura de código backend: ~75.47%
 Cobertura de TareaRestController: 100%
 Cobertura de EspacioService: 76.47%
 ```
+
+## 📅 14 de abril de 2025
+### 🚨 Problema: Error al crear tareas desde la versión websim.ai
++ 📌 Contexto: La interfaz websim.ai no podía crear tareas, mostrando el error "Failed to fetch" al intentar guardar.
++ ⚠️ Impacto: Imposibilidad de agregar nuevas tareas desde la interfaz alternativa.
+
+
+### ✅ Solución:
++ 🔍 Identificación de doble manejo del endpoint /api/tareas (tanto en frontend como en backend)
++ 🔧 Localización del conflicto en WebsimController.java que interceptaba solicitudes POST
++ ⚙️ Modificación de TareaRestController.java para asignar usuario predeterminado a tareas sin usuario
++ 📊 Corrección de URL en comunicación con backend (puerto 8082 en lugar de 8080)
++ 🎯 Resultado:
++ ✔️ Creación de tareas exitosa desde websim.ai
++ ✔️ Manejo adecuado de tareas sin usuario asignado
++ ✔️ Mejor comunicación entre componentes frontend-backend
++ 📘 Entrada para el Diario de Desarrollo
+
+## ✨ Logros del Día
+- Identificación y solución del problema de creación de tareas en websim.ai
+- Mejora en la comunicación entre frontend y backend
+- Corrección de configuración de puertos y referencias
+- Implementación de asignación automática de usuario predeterminado
+
+### 🧪 Cambios Implementados
+- Modificación en TareaRestController.java para asignar usuario por defecto
+- Corrección de URLs de comunicación con backend (puerto 8082)
+- Identificación de problemas en WebsimController.java
+
+### 🔧 Problemas Resueltos
+- Error "Failed to fetch" al crear tareas desde websim.ai
+- Conflicto en manejo de endpoint /api/tareas
+- Falta de usuario asignado en tareas creadas desde interfaz alternativa
+
+### 📊 Progreso
+- OCM-17 (Comunicación API): [████████████████████] 100% (FINALIZADA)
+- OCM-26 (Integración Frontend-Backend): [████████████████████] 100% (FINALIZADA)
+
+### 🔄 Tareas Jira Completadas
+- OCM-17: Configuración de comunicación con API (FINALIZADA)
+- OCM-26: Pruebas de integración frontend-backend (FINALIZADA)
+
+### 🗃️ Commit Recomendado
+- Añadir todos los cambios relacionados con el problema específico
+- git add src/main/java/com/ordenconmimo/usuario/controladores/TareaRestController.java
+- git add 
+  src/main/java/com/ordenconmimo/orden_con_mimo_frontend/controllers/WebsimController.java
+- git add src/main/resources/application.properties
+- git add src/main/java/com/ordenconmimo/config/CorsConfig.java
+
+### 📝 Crear commit con un mensaje descriptivo
+- git commit -m "Fix: Solución al problema de creación de tareas desde websim.ai, añadiendo asignación automática de usuario y corrigiendo configuración de puertos"
+- Subir los cambios al repositorio remoto
+- git push origin main
