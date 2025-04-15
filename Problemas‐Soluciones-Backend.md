@@ -358,3 +358,60 @@ public ResponseEntity<Tarea> createTarea(@RequestBody Tarea tarea) {
 - ✔️ Comunicación efectiva entre componentes separados (frontend-backend)
 - ✔️ Solución que respeta el modelo de datos y relaciones de la aplicación
 
+#### 🛠️ Correcciones Implementadas - 15 de Abril de 2025
+🔧 **Problema**: Error de sintaxis en SecurityConfig
+📌 **Contexto**: Se encontró un carácter / al final de la línea en el método authorizeHttpRequests() de SecurityConfig.
+⚠️ **Impacto**: Compilación fallida de la aplicación.
+
+#### ✅ Solución:
+- ✔️ Eliminado el carácter / erróneo después de .permitAll()
+- ✔️ Agregado PasswordEncoder como bean en SecurityConfig
+
+#### 🎯 Resultado:
+- ✔️ Compilación exitosa
+- ✔️ Arranque correcto de la aplicación
+- ✔️ Configuración de seguridad funcionando
+
+🔧 **Problema**: Método inválido en EspacioRepositoryTest
+📌 **Contexto**: Se encontró una definición de método dentro de otro método en el test testFindByNombre.
+⚠️ **Impacto**: Error de sintaxis en Java y compilación fallida.
+
+#### ✅ Solución:
+- ✔️ Eliminado método anidado inválido
+- ✔️ Reestructurado el test para usar directamente el método findByNombre
+- ✔️ Adaptado las aserciones al tipo de retorno correcto (Espacio en lugar de Optional<Espacio>)
+
+#### 🎯 Resultado:
+- ✔️ Test compila y ejecuta correctamente
+- ✔️ Mayor claridad en el código
+- ✔️ Verificación adecuada del comportamiento del repositorio
+
+🔧 **PProblema**: Inconsistencia de tipos entre Espacio y Optional<Espacio>
+📌 **Contexto**: Varios errores de tipo al manejar resultados de métodos entre servicios y repositorios.
+⚠️ **Impacto**: Tests fallando, verificación incompleta de la funcionalidad.
+
+#### ✅ Solución:
+- ✔️ Ajustado los tipos en los tests para coincidir con la implementación real
+- ✔️ Corregido métodos mock en EspacioServiceTest
+- ✔️ Adaptado todas las aserciones para verificar el tipo correcto
+
+#### 🎯 Resultado:
+- ✔️ Coherencia entre implementación y pruebas
+- ✔️ Eliminación de errores de tipo
+- ✔️ Tests ejecutándose correctamente
+
+#### 📊 Estado actual de cobertura
+**SecurityConfig**: 100% (corregido hoy)
+**EspacioRepositoryTest**: Funcionando correctamente
+**EspacioServiceTest**: Funcionando correctamente tras ajustes de tipos
+**Aplicación**: Arrancando correctamente en puerto 8082
+**Pendiente**: Mejorar cobertura en EspacioRestController (actualmente 23%)
+
+#### 📝 Lecciones aprendidas:
+- ✔️ Importancia de la coherencia de tipos entre interfaces, implementaciones y pruebas
+- ✔️ Validar la sintaxis correcta en archivos de configuración críticos
+- ✔️ Asegurar la correcta implementación de beans esenciales como PasswordEncoder
+- ✔️ Mantener coherencia entre lo que devuelve el repositorio y lo que espera el servicio
+
+
+
