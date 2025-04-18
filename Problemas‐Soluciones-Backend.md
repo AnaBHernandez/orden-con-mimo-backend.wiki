@@ -231,7 +231,7 @@
 - ✔️ Mayor flexibilidad para futuras integraciones
 
 ---
-# 📚 Lecciones Aprendidas
+## 📚 Lecciones Aprendidas
 - 📚Planificación arquitectónica anticipada: Definir claramente la arquitectura antes de comenzar el desarrollo para evitar - - cambios estructurales profundos
 - 📚Control de versiones temprano: Establecer el repositorio Git con la estructura correcta desde el inicio del proyecto
 - 📚Documentación continua: Actualizar la documentación en paralelo a los cambios de código para mantener la coherencia.
@@ -318,7 +318,7 @@
 - ✔️ Mayor consistencia en toda la base de código
 
 ---
-# 📚 Lecciones Aprendidas
+## 📚 Lecciones Aprendidas
 - 📚 Estandarización temprana: Establecer convenciones de nomenclatura al inicio del proyecto para evitar inconsistencias.
 - 📚 Pruebas continuas: Implementar tests desde el principio, no como un paso final, para detectar problemas temprano.
 - 📚 Claridad en mocks: Mantener una clara separación entre objetos reales y mocks en pruebas para evitar confusiones.
@@ -407,7 +407,7 @@ public ResponseEntity<Tarea> createTarea(@RequestBody Tarea tarea) {
 **Aplicación**: Arrancando correctamente en puerto 8082
 **Pendiente**: Mejorar cobertura en EspacioRestController (actualmente 23%)
 
-# 📝 Lecciones aprendidas:
+## 📝 Lecciones aprendidas:
 - ✔️ Importancia de la coherencia de tipos entre interfaces, implementaciones y pruebas
 - ✔️ Validar la sintaxis correcta en archivos de configuración críticos
 - ✔️ Asegurar la correcta implementación de beans esenciales como PasswordEncoder
