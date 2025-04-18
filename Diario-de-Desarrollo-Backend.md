@@ -313,3 +313,35 @@ Cobertura de EspacioService: 76.47%
 - ✅ Valor de las pruebas unitarias para identificar errores sutiles
 - ✅ Beneficio de separar claramente los tipos de retorno (Entidad vs Optional<Entidad>)
 
+## 📅 17 de abril de 2025
+### ✨ Logros del Día
++ Corrección de tests en frontend para probar controlador MVC (no REST)
++ Aumento de cobertura del frontend de 36.48% a 44.64%
++ Verificación de comunicación correcta entre frontend (8081) y backend (8082)
++ Solución del problema de mapeo entre título y nombre en creación de tareas
++ Actualización de documentación de problemas y soluciones
+
+### 🧪 Tests Corregidos
++ TareaControllerTest adaptado para verificar vistas y redirecciones
++ Corrección del método testEliminarTarea para usar when() en lugar de doNothing()
++ Actualización de URLs en tests para coincidir con implementación real
+
+### 🔧 Problemas Resueltos
++ Discrepancia entre el enfoque del controlador (MVC) y los tests (REST)
++ Error en mockito con "Only void methods can doNothing()"
++ Verificación exitosa de comunicación frontend-backend
+
+### 📊 Progreso
+```
+Cobertura frontend: [██████████░░░░░░░░░░] 44.64%
+Comunicación F/B: [████████████████████] 100%
+Frontend tareas CRUD: [██████████████░░░░] 70%
+
+```
+
+### 📝 Próximos Pasos
+1. 📈 Aumentar cobertura de tests en frontend para alcanzar 70%
+2. 🎨 Completar implementación del tema Reino MIMO en frontend
+3. 🔄 Implementar funcionalidad de edición y eliminación de tareas
+4. 📱 Mejorar interfaz de usuario para mobile
+
