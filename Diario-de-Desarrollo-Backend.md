@@ -338,7 +338,6 @@ Comunicación F/B: [████████████████████
 Frontend tareas CRUD: [██████████████░░░░] 70%
 
 ```
-
 ### 📝 Próximos Pasos
 1. 📈 Aumentar cobertura de tests en frontend para alcanzar 70%
 2. 🎨 Completar implementación del tema Reino MIMO en frontend
