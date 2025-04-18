@@ -232,11 +232,11 @@
 
 ---
 #### 📚 Lecciones Aprendidas
-#### 📚Planificación arquitectónica anticipada: Definir claramente la arquitectura antes de comenzar el desarrollo para evitar cambios estructurales profundos
-#### 📚Control de versiones temprano: Establecer el repositorio Git con la estructura correcta desde el inicio del proyecto
-#### 📚Documentación continua: Actualizar la documentación en paralelo a los cambios de código para mantener la coherencia.
-#### 📚Gestión ágil del cambio: Adaptar la metodología y herramientas para responder rápidamente a cambios de requisitos
-#### 📚Pruebas de integración temprana: Validar la comunicación entre componentes desde las fases iniciales del desarrollo
+- 📚Planificación arquitectónica anticipada: Definir claramente la arquitectura antes de comenzar el desarrollo para evitar - - cambios estructurales profundos
+- 📚Control de versiones temprano: Establecer el repositorio Git con la estructura correcta desde el inicio del proyecto
+- 📚Documentación continua: Actualizar la documentación en paralelo a los cambios de código para mantener la coherencia.
+- 📚Gestión ágil del cambio: Adaptar la metodología y herramientas para responder rápidamente a cambios de requisitos
+- 📚Pruebas de integración temprana: Validar la comunicación entre componentes desde las fases iniciales del desarrollo
 
 ### 🧪 Problema: Error en tests de EspacioServiceTest
 📌 **Contexto:** Al implementar pruebas para EspacioService, aparecían errores porque los métodos getTitulo() y setTitulo() estaban siendo utilizados en lugar de getNombre() y setNombre().
@@ -318,12 +318,12 @@
 - ✔️ Mayor consistencia en toda la base de código
 
 ---
-#### 📚 Lecciones Aprendidas
-#### 📚 Estandarización temprana: Establecer convenciones de nomenclatura al inicio del proyecto para evitar inconsistencias.
-#### 📚 Pruebas continuas: Implementar tests desde el principio, no como un paso final, para detectar problemas temprano.
-#### 📚 Claridad en mocks: Mantener una clara separación entre objetos reales y mocks en pruebas para evitar confusiones.
-#### 📚 Pruebas completas: Asegurar que todos los caminos de código estén cubiertos, considerando tanto éxitos como errores.
-#### 📚 Diseño frontend-backend: Planificar la comunicación entre capas desde el principio para evitar problemas de integración.
+- 📚 Lecciones Aprendidas
+- 📚 Estandarización temprana: Establecer convenciones de nomenclatura al inicio del proyecto para evitar inconsistencias.
+- 📚 Pruebas continuas: Implementar tests desde el principio, no como un paso final, para detectar problemas temprano.
+- 📚 Claridad en mocks: Mantener una clara separación entre objetos reales y mocks en pruebas para evitar confusiones.
+- 📚 Pruebas completas: Asegurar que todos los caminos de código estén cubiertos, considerando tanto éxitos como errores.
+- 📚 Diseño frontend-backend: Planificar la comunicación entre capas desde el principio para evitar problemas de integración.
 
 ### 🚨 Problema: Error al crear tareas desde la interfaz websim.ai
 📌 **Contexto**: Al implementar la interfaz alternativa con websim.ai, las peticiones para crear tareas fallaban con el error "Failed to fetch".
