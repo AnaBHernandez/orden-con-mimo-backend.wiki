@@ -413,5 +413,37 @@ public ResponseEntity<Tarea> createTarea(@RequestBody Tarea tarea) {
 - ✔️ Asegurar la correcta implementación de beans esenciales como PasswordEncoder
 - ✔️ Mantener coherencia entre lo que devuelve el repositorio y lo que espera el servicio
 
+### 🧪 Problema: Tests del frontend fallando con errores 404
+📌 **Contexto:** Los tests de TareaControllerTest esperaban un controlador REST, pero el controlador real era un controlador MVC con Thymeleaf.
+⚠️ **Impacto:** Cobertura de pruebas baja (36.48%) y tests fallando con errores 404.
+
+#### ✅ Solución:
+- 🔍 Identificación de la discrepancia entre tipos de controladores
+- 🔄 Modificación de tests para probar correctamente un controlador MVC:
+  - ✔️ Cambio de rutas REST (/api/tareas) a rutas MVC (/tareas)
+  - ✔️ Verificación de vistas devueltas en lugar de respuestas JSON
+  - ✔️ Prueba de redirecciones en lugar de códigos HTTP específicos
+- 🛠️ Corrección del test de eliminación para usar when() en lugar de doNothing()
+
+#### 🎯 Resultado:
+- ✔️ Aumento de cobertura del frontend de 36.48% a 44.64%
+- ✔️ Tests pasando correctamente
+- ✔️ Mejor comprensión de la estructura de la aplicación
+
+### 🔄 Problema: Comunicación frontend-backend configurada correctamente
+📌 **Contexto:** Necesidad de verificar que el frontend (puerto 8081) se comunique adecuadamente con el backend (puerto 8082).
+⚠️ **Impacto:** Posibles errores en la creación, listado y gestión de tareas.
+
+#### ✅ Solución:
+- 🔧 Configuración de CORS en backend para aceptar peticiones desde localhost:8081
+- 🌐 Verificación de URLs correctas en TareaApiService
+- 🔄 Implementación de mapeo adecuado entre campos (titulo → nombre)
+- 🧪 Pruebas manuales de creación y listado de tareas
+
+#### 🎯 Resultado:
+- ✔️ Comunicación exitosa entre frontend y backend
+- ✔️ Tareas creadas correctamente desde el frontend
+- ✔️ Listado de tareas funcionando adecuadamente
+
 
 
