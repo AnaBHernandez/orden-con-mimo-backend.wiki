@@ -334,11 +334,11 @@ git push origin main
 
 ### ✨ Logros del Día
 ```diff
-+ Corrección de tests en frontend para probar controlador MVC (no REST)
-+ Aumento de cobertura del frontend de 36.48% a 44.64%
-+ Verificación de comunicación correcta entre frontend (8081) y backend (8082)
-+ Solución del problema de mapeo entre título y nombre en creación de tareas
-+ Actualización de documentación de problemas y soluciones
+- ✔️ Corrección de tests en frontend para probar controlador MVC (no REST)
+- ✔️ Aumento de cobertura del frontend de 36.48% a 44.64%
+- ✔️ Verificación de comunicación correcta entre frontend (8081) y backend (8082)
+- ✔️ olución del problema de mapeo entre título y nombre en creación de tareas
+- ✔️ Actualización de documentación de problemas y soluciones
 ```
 
 ### 🧪 Tests Corregidos
@@ -363,3 +363,49 @@ git push origin main
 - 🎨 Completar implementación del tema Reino MIMO en frontend
 - 🔄 Implementar funcionalidad de edición y eliminación de tareas
 - 📱 Mejorar interfaz de usuario para mobile
+
+# 📘 Diario de Desarrollo Backend
+Este documento registra el progreso diario y los hitos alcanzados durante el desarrollo del proyecto backend.
+
+## 📅 18 de abril de 2025
+
+### ✨ Logros del Día
+- ✅ Mejora de la gestión de fechas límite en tareas
+- ✅ Implementación de método toggle para completar/descompletar tareas
+- ✅ Corrección de pruebas para validar correctamente fechas nulas y vacías
+- ✅ Mejora en la comunicación sobre fechas entre frontend y backend
+- ✅ Aumento de cobertura en TareaRestController a 87%
+- ✅ Documentación detallada del manejo de fechas
+
+### 🧪 Cambios Implementados
+- ✔️ Mejora en el método guardarTarea() para validar formato de fechas
+- ✔️ Implementación de pruebas para verificar el comportamiento con fechas nulas
+- ✔️ Corrección del serializador de LocalDate para manejar casos especiales
+- ✔️ Documentación detallada de las convenciones de fechas
+
+### 🔧 Problemas Resueltos
+- 🛑 Problema: Inconsistencia en manejo de fechas límite
+- 📌 Contexto: Errores al procesar fechas nulas o en formato incorrecto
+- ⚠️ Impacto: Tareas no se guardaban correctamente
+- ✅ Solución: Implementación de validador de formato de fechas
+- ⚠️ Problema: Tests incompletos para fechas límite
+- 📌 Contexto: Falta de pruebas para casos límite (nulos, vacíos)
+- ⚠️ Impacto: Comportamiento inconsistente no detectado
+- ✅ Solución: Ampliación de suite de pruebas para cubrir todos los casos
+
+### 📊 Progreso
+```
+- Cobertura TareaRestController: [█████████████████░░░] 87%
+- Cobertura EspacioServiceTest: [████████████████░░░░] 80%
+- Manejo de fechas: [████████████████████] 100%
+```
+### 📝 Próximos Pasos
+
+- 📈 Mejorar cobertura en EspacioRestController (actualmente 23%)
+- 📈 Implementar pruebas específicas para validación de fechas en frontend
+- 🔄 Actualizar documentación sobre manejo de fechas
+
+### 📚 Lecciones Aprendidas
+- ✅ Importancia de gestionar correctamente tipos de datos complejos como fechas
+- ✅ Valor de las pruebas para casos límite y escenarios excepcionales
+- ✅ Necesidad de documentar claramente las convenciones de formato
