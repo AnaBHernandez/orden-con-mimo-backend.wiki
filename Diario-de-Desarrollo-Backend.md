@@ -2,7 +2,6 @@
 Este documento registra el progreso diario y los hitos alcanzados durante el desarrollo del proyecto backend (Torre del Consejo).
 
 ## 📅 31 de marzo de 2025
-### ✨ Logros del Día
 ```diff
 + Estructura inicial del proyecto
 + Configuración Git
