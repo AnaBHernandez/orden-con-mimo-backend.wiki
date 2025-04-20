@@ -1,207 +1,200 @@
-# 🏰 Planos de la Torre del Consejo (Backend)
+# 📚 Estructura del Backend - Orden con MIMO
 
-Este pergamino real describe la estructura y organización de la **Torre del Consejo**, el centro de sabiduría del Reino MIMO.
+Este documento describe la estructura y organización del componente backend del proyecto **Orden con MIMO**.
 
+---
 
-## 🌐 El Gran Mapa del Reino
+## 🌐 Visión General
 
-El Reino MIMO se divide en dos grandes torres:
+El backend de **Orden con MIMO** es una aplicación **Spring Boot** que implementa una **API REST** para gestionar tareas y espacios según el método MIMO. Este método, creado por Ana Belén Hernández, se basa en la idea de que _"tu casa es tu mente"_, conectando la organización del espacio físico con el bienestar mental.
 
-- **Torre del Consejo (Backend)** 🔙: Centro de sabiduría que proporciona decretos y servicios a través de **mensajeros reales** (API REST).
-- **Torre del Salón Real (Frontend)** 🖼️: La fachada visible del reino donde los ciudadanos interactúan con los servicios reales, decorada con el emblema de las cuatro provincias MIMO.
+---
 
+## 📁 Estructura de Directorios
 
-## 📁 Planos de las Torres
+El backend está organizado por funcionalidades:
 
-### Torre del Consejo (Backend)
+- `usuario`: Gestión de usuarios y sus tareas.  
+- `espacio`: Gestión de espacios físicos.  
+- `seguridad`: Autenticación y autorización.  
+- `comun`: Componentes compartidos.  
+- `config`: Configuraciones generales.  
 
-Organización por provincias y servicios:
+---
 
-- `usuario`: Registros de ciudadanos y sus misiones.
-- `espacio`: Territorios y jurisdicciones del reino.
-- `seguridad`: Guardia real y protocolos de acceso.
-- `comun`: Recursos compartidos por todas las provincias.
-- `config`: Decretos generales del reino.
+## 📱 Capas del Backend
 
-### Torre del Salón Real (Frontend)
+### 🎨 Capa de Presentación
 
-Estructura del frontend:
+- **Endpoints REST**: Donde los usuarios presentan sus peticiones.
+- **API REST**: Comunicación entre el cliente y el servidor.
 
-- `pages`: Salones reales según función (misiones, territorios, etc.).
-- `assets/css`: Tapices y decoraciones visuales (tema Reino MIMO).
-- `assets/js`: Pergaminos mágicos (scripts) organizados por provincia.
-- `assets/img`: Emblemas, estandartes y otros símbolos del reino.
+### 💡 Capa de Negocio
 
+- Contiene la lógica de negocio de la aplicación.
+- Servicios para la gestión de tareas y espacios.
 
-## 📱 Niveles de la Torre del Consejo
+### 💾 Capa de Persistencia
 
-### Nivel Superior - Atrio de Mensajeros 🎨
+- **Repositorios** para el acceso a la base de datos.
+- **Entidades** que representan las categorías y modelos principales.
 
-- **Torre del Salón Real**: Donde los ciudadanos presentan sus peticiones.
-- **Mensajeros Reales**: Sistema de comunicación (API REST) que transmite decretos y respuestas.
+---
 
-### Nivel Medio - Cámara del Consejo 💡
+## 🔄 Comunicación Cliente-Servidor
 
-- Contiene la sabiduría del reino (lógica de negocio).
-- Implementa servicios para gestionar misiones y territorios.
+- 📤 El frontend envía peticiones HTTP al backend.  
+- 📥 El backend responde con datos en formato JSON.  
+- ⚙️ Los servicios implementan la lógica de negocio.  
+- 💽 Los repositorios actualizan la base de datos.
 
-### Nivel Inferior - Archivos Reales 💾
+---
 
-- Archiveros (repositorios) para acceder a los grandes libros del reino.
-- Pergaminos oficiales (entidades) que representan provincias y misiones.
-
-
-## 🔄 Los Mensajeros Reales (Comunicación)
-
-- 📤 La Torre del Salón Real envía **mensajeros** (peticiones HTTP) a la Torre del Consejo.
-- 📥 La Torre del Consejo responde con **pergaminos reales** (respuestas JSON).
-- ⚙️ Los **Consejeros Reales** (servicios) implementan la sabiduría del reino para cada petición.
-- 💽 Los **Grandes Archiveros** (repositorios) mantienen actualizado el **Gran Libro del Reino**.
-
-
-
-## 📊 Mapa General del Reino
-
-```plaintext
+## 📊 Diagrama General de Arquitectura
+```
 ┌────────────────────────────┐     ┌────────────────────────────┐     ┌────────────────────────┐
-│    TORRE DEL SALÓN REAL    │ <-->|     TORRE DEL CONSEJO      │<--->│      GRAN ARCHIVO      │
-│           (8081)           │ HTTP│          (8082)            │ JPA │                        │
-├────────────────────────────┤     ├────────────────────────────┤     ├────────────────────────┤
-│ Tapices Mágicos (Thymeleaf)│     │ Mensajeros Reales (REST)   │     │ Libro Mágico H2        │
-│ Decoraciones (HTML/CSS)    │     │ Heraldos Reales            │     │                        │
-│ Pergaminos (JavaScript)    │     │ Consejeros Reales          │     │                        │
+│        FRONTEND            │ <-->|          BACKEND           │<--->│      BASE DE DATOS     │
+│           (8081)           │ HTTP│          (8082)            │ JPA │        H2 (memoria)    │
 └────────────────────────────┘     └────────────────────────────┘     └────────────────────────┘
+```
 
+---
+
+## 📊 Estructura Detallada del Backend
+
+```
 ┌──────────────────────────────────────────────┐
-│            TORRE DEL CONSEJO (8082)          │
+│                 BACKEND (8082)               │
 └──────────────────────────────────────────────┘
                │
                ▼
 ┌────────────────────────────┐
-│ Mensajeros Reales (API REST)│
-│  ┌──────────────────────┐  │
-│  │ Rutas Reales         │  │
-│  │  - /tareas           │  │
-│  │  - /espacios         │  │
-│  └──────────────────────┘  │
+│ API REST                   │
+│  - /tareas                 │
+│  - /espacios               │
 └────────────┬───────────────┘
-             │
              ▼
 ┌────────────────────────────┐
-│ Heraldos Reales            │
-│ (Controladores)            │
+│ Controladores              │
 │  - TareaController         │
 │  - EspacioController       │
 └────────────┬───────────────┘
-             │
              ▼
 ┌────────────────────────────┐
-│ Consejeros Reales          │
-│ (Servicios)                │
+│ Servicios                  │
 │  - TareaService            │
 │  - EspacioService          │
 └────────────┬───────────────┘
-             │
              ▼
 ┌────────────────────────────┐
-│ Grandes Archiveros         │
-│ (Repositorios)             │
+│ Repositorios               │
 │  - TareaRepository         │
 │  - EspacioRepository       │
 └────────────┬───────────────┘
-             │
              ▼
 ┌────────────────────────────┐       ┌──────────────────────┐
-│ Pergaminos Oficiales       │<----->│ Gran Libro Mágico H2 │
-│ (Entidades)                │       │ (Base de datos)      │
+│ Entidades                  │<----->│ Base de datos H2     │
 │  - Tarea                   │       └──────────────────────┘
 │  - Espacio                 │
 │  - CategoriaMIMO           │
 └────────────────────────────┘
-
-
-
-## 🌐 Rutas Reales de los Mensajeros (Endpoints)
-
-### 📋 Misiones Reales (Tareas)
-
-- `GET /api/tareas`  
-  Obtener todas las misiones del reino.
-
-- `GET /api/tareas/{id}`  
-  Consultar una misión específica por su sello real.
-
-- `GET /api/tareas/categoria/{categoria}`  
-  Obtener misiones por provincia MIMO.
-
-- `POST /api/tareas`  
-  Crear una nueva misión real.
-
-- `PUT /api/tareas/{id}`  
-  Actualizar los detalles de una misión existente.
-
-- `DELETE /api/tareas/{id}`  
-  Retirar una misión del registro real.
-
-- `PATCH /api/tareas/{id}/completar`  
-  Marcar una misión como cumplida.
-
-
-
-### 🏠 Territorios del Reino (Espacios)
-
-- `GET /api/espacios`  
-  Obtener un mapa de todos los territorios.
-
-- `GET /api/espacios/{id}`  
-  Consultar un territorio específico por su sello real.
-
-- `POST /api/espacios`  
-  Establecer un nuevo territorio en el reino.
-
-- `PUT /api/espacios/{id}`  
-  Modificar los límites o características de un territorio.
-
-- `DELETE /api/espacios/{id}`  
-  Retirar un territorio del mapa oficial.
-
-- `GET /api/espacios/{id}/tareas`  
-  Consultar todas las misiones asignadas a un territorio.
-
-- `POST /api/espacios/{id}/tareas`  
-  Asignar una nueva misión a un territorio.
+```
 
 ---
 
-## 🧙‍♂️ Metáfora del Reino MIMO (Resumen de Términos)
+## 🌐 Endpoints de la API
 
-| 🏰 Elemento del Reino        | ⚙️ Término Técnico          |
-|-----------------------------|-----------------------------|
-| Torre del Consejo           | Backend (Spring Boot)       |
-| Torre del Salón Real        | Frontend (Thymeleaf, HTML)  |
-| Mensajeros Reales           | API REST                    |
-| Heraldos Reales             | Controladores               |
-| Consejeros Reales           | Servicios                   |
-| Grandes Archiveros          | Repositorios                |
-| Pergaminos Oficiales        | Entidades (JPA)             |
-| Gran Libro Mágico           | Base de Datos H2            |
-| Decreto Real de Paso        | Configuración CORS          |
-| Misiones Reales             | Tareas                      |
-| Territorios del Reino       | Espacios                    |
-| Provincias MIMO             | Categorías                  |
+### 📋 Gestión de Tareas
+
+- `GET /api/tareas` – Obtener todas las tareas.
+- `GET /api/tareas/{id}` – Consultar una tarea específica por su ID.
+- `GET /api/tareas/categoria/{categoria}` – Obtener tareas por categoría MIMO.
+- `POST /api/tareas` – Crear una nueva tarea.
+- `PUT /api/tareas/{id}` – Actualizar una tarea existente.
+- `DELETE /api/tareas/{id}` – Eliminar una tarea.
+- `PATCH /api/tareas/{id}/completar` – Marcar una tarea como completada.
+
+### 🏠 Gestión de Espacios
+
+- `GET /api/espacios` – Obtener todos los espacios.
+- `GET /api/espacios/{id}` – Consultar un espacio específico.
+- `POST /api/espacios` – Crear un nuevo espacio.
+- `PUT /api/espacios/{id}` – Modificar un espacio existente.
+- `DELETE /api/espacios/{id}` – Eliminar un espacio.
+- `GET /api/espacios/{id}/tareas` – Ver tareas asignadas a un espacio.
+- `POST /api/espacios/{id}/tareas` – Asignar tarea a un espacio.
+
+---
+
+## 🔄 Flujo de Comunicación
 
 
-```
-```
-TORRE DEL SALÓN REAL (8081)
-        |
-        | Mensajeros Reales (HTTP)
-        ▼
-TORRE DEL CONSEJO (8082)
-        |
-        | Decreto Real de Paso (CORS)
-        ▼
-     Usuarios Externos
-```
+---
 
+## 📊 Implementación actual
+
+- ✅ Gestión completa de tareas (CRUD)
+- ✅ Gestión de espacios (CRUD)
+- 🔁 Relación bidireccional entre tareas y espacios
+- 🛡️ Validación de datos
+- ✅ **Cobertura de pruebas:**
+  - 76.47% cobertura general del backend
+  - 100% cobertura en `TareaRestController`
+  - 76.47% cobertura en `EspacioService`
+
+---
+
+## 🔮 Servicios planificados
+
+- 📊 Análisis de distribución MIMO  
+- ⚖️ Algoritmos de equilibrio entre dimensiones  
+- 🔍 Detección de áreas desatendidas/sobreatendidas  
+- 📈 Visualización de patrones  
+- 🤖 Recomendaciones personalizadas  
+- 📢 Alertas automáticas  
+
+---
+
+## ⚙️ Configuración Técnica
+
+- Puerto: `8082`  
+- Base de datos: **H2** (en memoria)  
+- Gestión de dependencias: **Maven**  
+- Java: **JDK 21**  
+- Framework: **Spring Boot 3.x**  
+- JPA: **Spring Data JPA**  
+- Seguridad: **Spring Security**
+
+---
+
+## 🧩 Componentes Principales
+
+### Entidad `CategoriaMIMO`
+
+Enum que define las 4 dimensiones:
+
+| Dimensión  | Descripción                          | Color            |
+|------------|--------------------------------------|------------------|
+| Mírate     | Introspección, reflexión             | Morado `#614385` |
+| Imagina    | Creatividad, visualización           | Dorado `#F1C40F` |
+| Muévete    | Acción, movimiento                   | Naranja `#E67E22`|
+| Ordena     | Organización, estructura             | Verde `#27AE60`  |
+
+### Entidad `Tarea`
+
+- `id`
+- `nombre`
+- `descripcion`
+- `categoriaMIMO` (enum)
+- `fechaLimite`
+- `estado` (pendiente/en progreso/completada)
+- `espacio` (relación con Espacio)
+
+### Entidad `Espacio`
+
+- `id`
+- `nombre`
+- `descripcion`
+- `tareas` (lista de tareas asociadas)
+- `fechaCreacion`
 
