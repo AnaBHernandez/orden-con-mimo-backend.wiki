@@ -1,94 +1,68 @@
-# Backend - Orden con MIMO
+# 🌈 El Método MIMO
 
-## 📖 Visión General
+## 📘 Introducción
 
-El backend de Orden con MIMO es una aplicación Spring Boot que implementa una API REST para gestionar tareas y espacios según el método MIMO. Este método, creado por Ana Belén Hernández al observar que la mayoría de las personas necesitan ayuda para ordenar sus espacios, se basa en la filosofía de que "tu casa es tu mente", conectando la organización del espacio físico con el bienestar mental.
+El método MIMO es un sistema de organización creado por Ana Belén Hernández durante su práctica como organizadora profesional (2018-2021). Se basa en la filosofía de que "tu casa es tu mente", conectando la organización del espacio físico con el bienestar mental.
 
-## 📘 Método MIMO
+## 🧩 Las cuatro dimensiones MIMO
 
-El método MIMO divide las tareas en cuatro dimensiones esenciales:
+El método MIMO divide las tareas en cuatro categorías esenciales, cada una representada por un color:
 
-- **Mírate** (Morado #614385): Introspección, autoconocimiento, reflexión
-- **Imagina** (Dorado #F1C40F): Creatividad, planificación, visualización
-- **Muévete** (Naranja #E67E22): Acción, implementación, movimiento
-- **Ordena** (Verde #27AE60): Estructura, mantenimiento, organización
+### 🟣 Mírate (Morado #614385)
+- **Enfoque**: Introspección, autoconocimiento, reflexión
+- **Actividades**: Meditación, autocuidado, desarrollo personal
+- **Beneficios**: Mejora del autoconocimiento y equilibrio emocional
+- **Ejemplos**: Journaling, práctica de mindfulness, terapia
 
-## 🏛️ Arquitectura
+### 🟡 Imagina (Dorado #F1C40F)
+- **Enfoque**: Creatividad, planificación, visualización
+- **Actividades**: Brainstorming, diseño, planificación
+- **Beneficios**: Desarrollo de la creatividad y capacidad de innovación
+- **Ejemplos**: Diseñar un proyecto, planificar un viaje, crear arte
 
-El backend está estructurado según el patrón de capas:
+### 🟠 Muévete (Naranja #E67E22)
+- **Enfoque**: Acción, implementación, movimiento
+- **Actividades**: Ejercicio, implementación de ideas, acción
+- **Beneficios**: Transformación de ideas en realidad, activación
+- **Ejemplos**: Ejercicio físico, implementar un plan, realizar tareas activas
 
-- **Controladores REST**: Gestionan las peticiones HTTP y definen los endpoints de la API
-- **Servicios**: Implementan la lógica de negocio y las reglas del método MIMO
-- **Repositorios**: Manejan el acceso a datos y la persistencia
-- **Entidades**: Representan los objetos de dominio (Tareas y Espacios)
+### 🟢 Ordena (Verde #27AE60)
+- **Enfoque**: Organización, estructura, mantenimiento
+- **Actividades**: Limpieza, organización, administración
+- **Beneficios**: Creación de sistemas eficientes y entornos ordenados
+- **Ejemplos**: Organizar documentos, limpiar espacios, crear sistemas
 
-## 🧩 Componentes Principales
+## 🔄 El Equilibrio MIMO
 
-### Entidades
+El método MIMO promueve el equilibrio entre estas cuatro dimensiones. Una persona equilibrada:
 
-- **Tarea**: Representa una tarea categorizada según las dimensiones MIMO
-- **Espacio**: Representa un espacio físico que puede contener tareas
-- **CategoriaMIMO**: Enum que define las cuatro dimensiones del método
+- Se toma tiempo para la reflexión personal (Mírate)
+- Desarrolla su creatividad y planifica (Imagina)
+- Pasa a la acción e implementa sus planes (Muévete)
+- Mantiene el orden y la estructura en su vida (Ordena)
 
-### Repositorios
+## 📊 Análisis de distribución MIMO
 
-- **TareaRepository**: Proporciona métodos para acceder y manipular tareas
-- **EspacioRepository**: Proporciona métodos para acceder y manipular espacios
+Una de las herramientas del método es el análisis de la distribución de tareas entre las cuatro categorías:
 
-### Servicios
+1. **Identificación**: Clasificar todas las tareas según las categorías MIMO
+2. **Cuantificación**: Determinar el porcentaje de tareas en cada categoría
+3. **Análisis**: Identificar categorías sobrerepresentadas o subrepresentadas
+4. **Equilibrio**: Ajustar la distribución para lograr mayor balance
 
-- **TareaService/TareaServiceImpl**: 
-  - Gestión completa de tareas categorizadas por dimensiones MIMO
-  - Operaciones CRUD para crear, leer, actualizar y eliminar tareas
-  - Implementación de métodos para obtener tareas por categoría MIMO
-  - Documentación JavaDoc completa
+## 🏠 MIMO en los espacios físicos
 
-- **EspacioService/EspacioServiceImpl**:
-  - Gestión de espacios y su relación con las tareas
-  - Métodos para agregar y quitar tareas de espacios específicos 
-  - Validación completa de los datos de espacios
-  - Implementación de "actualizarEspacio" y "obtenerTareasDeEspacio"
-  - Cobertura de pruebas mejorada de 27% a 76.47%
+El método MIMO también se aplica a la organización de espacios físicos:
 
-- **Integración Tarea-Espacio**:
-  - Relación bidireccional entre tareas y espacios
-  - Implementación completa de la relación "tu casa es tu mente" 
-  - Corrección de las consultas para obtener tareas por espacio
-  - Solución a problemas de integración entre componentes
+- **Mírate**: Espacios para la reflexión y el descanso (dormitorio, rincón de lectura)
+- **Imagina**: Áreas de creatividad y planificación (estudio, área de proyectos)
+- **Muévete**: Zonas de actividad y ejercicio (gimnasio en casa, cocina)
+- **Ordena**: Sistemas de organización (almacenaje, archivo)
 
-### Controladores
+## 🌟 Beneficios del Método MIMO
 
-- **TareaRestController**: Expone endpoints para gestionar tareas
-- **EspacioRestController**: Expone endpoints para gestionar espacios
-
-### Configuración
-
-- **CorsConfig**: Permite la comunicación con el frontend
-- **SecurityConfig**: Configura la seguridad básica de la aplicación
-
-## 🔄 Comunicación con el Frontend
-
-El backend se comunica con el frontend a través de su API REST. La configuración CORS permite solicitudes desde el puerto 8081, donde se ejecuta el frontend.
-
-## 📊 Cobertura de Pruebas
-
-La cobertura general del backend es del 76.47%, con una cobertura del 100% para TareaRestController.
-
-## 🔮 Servicios planificados que implementarán la filosofía MIMO
-
-Los siguientes servicios están planificados para futuras iteraciones:
-
-### Análisis de distribución
-Se evaluará el equilibrio entre las distintas categorías de tareas (Mírate, Imagina, Muévete, Ordena) para detectar áreas desatendidas o sobreatendidas.
-
-### Generación de recomendaciones
-Basado en los resultados del análisis, se sugerirán acciones o ajustes que el usuario puede tomar para mejorar su balance en cada dimensión.
-
-Actualmente, la aplicación ya implementa completamente la gestión de tareas y espacios con sus correspondientes categorizaciones MIMO, sentando las bases para estas funcionalidades avanzadas.
-
-## ⚙️ Configuración Técnica
-
-- **Puerto**: 8082
-- **Base de datos**: H2 (en memoria)
-- **Gestión de dependencias**: Maven
-- **Java**: JDK 21
+- **Visión holística**: Integra diferentes aspectos de la vida
+- **Conciencia**: Aumenta la conciencia sobre el equilibrio personal
+- **Eficiencia**: Mejora la gestión del tiempo y los recursos
+- **Bienestar**: Promueve un estilo de vida equilibrado
+- **Claridad**: Facilita la toma de decisiones
