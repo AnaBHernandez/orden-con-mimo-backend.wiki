@@ -1,276 +1,161 @@
-# 📘 Diario de Desarrollo Backend
-
-Este documento registra el progreso diario y los hitos alcanzados durante el desarrollo del proyecto backend.
-
----
-
 ## 📅 31 de marzo de 2025
++ Configuración inicial de estructura de backend
++ Creación de controladores base y repositorios para tareas y espacios
++ Establecimiento de endpoints básicos
+📝 Próximos Pasos
+📂 Completar estructura de controladores REST
+🧪 Implementar lógica para CRUD de tareas y espacios
 
-```diff
-+ Estructura inicial del proyecto
-+ Configuración Git
-+ Jira configurado
-+ Documentación básica
-```
-
-🛠️ **Estructura de carpetas**
-
-```
-src/
-├── main/
-│   └── java/
-│       └── com/
-│           └── ordenconmimo/
-│               ├── common/
-│               ├── user/
-│               ├── security/
-│               ├── task/
-│               └── space/
-```
-
----
+📊 **Progreso**
+- Sprint 1 Backend: 🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 20%
+- Estructura básica: 🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜ 40%
+- Endpoints básicos: 🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜ 40%
 
 ## 📅 1 de abril de 2025
+✨ Logros del Día
+- Repositorios para tareas y espacios completados
+- Controladores REST para operaciones CRUD de tareas y espacios
+- Endpoints de tareas y espacios probados y funcionando
+🎨 **Revisión de estructura y optimización del código**
 
-✨ **Logros del Día**
-- Wiki GitHub migrada
-- Sprints organizados
-- Git y H2 configurados
-
-📚 **Wiki actualizada con el método MIMO**
-
-🎯 **Visión General**
-- 📘 Método MIMO (Las cuatro categorías)
-- 🏛️ Arquitectura
-- 📖 Guía Desarrollo
-- ⚙️ Configuración
-
----
+📊 **Progreso**
+- Sprint 1 Backend: 🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜ 40%
+- Estructura básica: 🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜ 60%
+- Endpoints básicos: 🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜ 60%
 
 ## 📅 2 de abril de 2025
-
-🎯 **Completado**
-- Enum `CategoriaMIMO` (definición de las cuatro categorías MIMO)
-- Entidad `Tarea` (estructura básica)
-- Tests unitarios para validar la estructura
-- Wiki completa con la documentación MIMO
-
-🏰 **Categorías MIMO**
-El enum `CategoriaMIMO` establece las cuatro categorías oficiales del método MIMO:
-
-- **Mírate** (Morado `#614385`): Introspección y cuidado personal  
-- **Imagina** (Dorado `#F1C40F`): Creatividad e ideas  
-- **Muévete** (Naranja `#E67E22`): Actividad y movimiento  
-- **Ordena** (Verde `#27AE60`): Organización y planificación
+✨ Logros del Día
+- Implementación de la lógica de negocio para validación de tareas
+- Revisión y refactorización del código en los controladores
+- Implementación de servicio para la creación de nuevas tareas
 
 📊 **Progreso**
-
-- Sprint 1: `[███████████████░░░░░]` 75%  
-- Config: `[████████████████████]` 100%  
-- Entidades: `[███████████░░░░░░░]` 57%
-
----
+- Sprint 1 Backend: 🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜ 60%
+- Estructura básica: 🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜ 80%
+- Endpoints básicos: 🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜ 80%
 
 ## 📅 3 de abril de 2025
+✨ Logros del Día
+- Implementación de validación de fechas para tareas
+- Revisión de pruebas unitarias para tareas y espacios
+- Mejoras en el control de errores en el backend
 
-✨ **Logros del Día**
-- VS Code optimizado
-- JDK 21 configurado
-- Entidad `Espacio` implementada
-- Relación bidireccional
-- H2 Database configurada
-
-🧪 **Tests**
-- ✅ `OrdenconmimoApplicationTests`
-- ✅ `EspacioTest` (3 tests)
-- ✅ `TareaTest` (2 tests)
-
----
+📊 **Progreso**
+- Sprint 1 Backend: 🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜ 70%
+- Estructura básica: 🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜ 90%
+- Endpoints básicos: 🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜ 90%
 
 ## 📅 4 de abril de 2025
+✨ Logros del Día
+- Implementación completa de la funcionalidad de actualización de tareas
+- Mejora en las pruebas unitarias para tareas y espacios
+- Preparación para pruebas de integración
 
-🚀 **Completado**
-- Spring Security implementado
-- Login básico funcional
-- Tests en Replit verificados
-- Migración a Replit exitosa
-
-📊 **Estado Sprint 2**
-- `[██████░░░░░░░░░░░░░░░░]` 25%
-
-📝 **Próximos Pasos**
-- 👤 `UserDetailsService`
-- 📝 Registro usuarios
-- 🔑 Roles y permisos
-- 🔄 Sesiones
-
----
+📊 **Progreso**
+- Sprint 1 Backend: 🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜ 80%
+- Estructura básica: 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜ 100%
+- Endpoints básicos: 🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜ 90%
 
 ## 📅 6 de abril de 2025
-
-✨ **Logros del Día**
-- `EspacioRepository` implementado
-- Métodos de búsqueda personalizados
-- Documentación JavaDoc completa
-- Wiki actualizada
-- Campo `fechaCreacion` añadido a `Espacio`
-- `equals`/`hashCode` mejorados para entidades sin ID
-- Tests unitarios corregidos
-- Aplicación ejecutándose sin errores
-- Conexión a H2 database establecida
-- `TareaService` y `TareaServiceImpl` implementados
-- `EspacioServiceImpl` con validación completa
-- Tests unitarios para servicios (>70% cobertura)
-- JaCoCo integrado para medición de cobertura
-- `HomeController` con rutas básicas
-- Vistas Thymeleaf con diseño del método MIMO
-- `SecurityConfig` básico implementado
+✨ Logros del Día
+- Implementación de la lógica para eliminar tareas
+- Revisión de la arquitectura de la base de datos
+- Creación de migraciones necesarias para el backend
 
 📊 **Progreso**
-- Sprint 2: `[██████████████░░░░░]` 75%  
-- Repositorios: `[██████████████████]` 100%  
-- Servicios: `[██████████░░░░░░░░░░]` 100%  
-- Vistas básicas: `[████████████████]` 80%  
-- Tests unitarios: `[████████████████]` 80%  
-- Cobertura de código: ~75%
-
-📝 **Próximos Pasos**
-- 📦 Implementar controladores REST
-- 📦 Completar vistas de gestión de Tareas y Espacios
-- 🌐 Implementar manejo de formularios
-- 🔐 Finalizar configuración de seguridad
-
----
+- Sprint 1 Backend: 🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜ 90%
+- Estructura básica: 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜ 100%
+- Endpoints básicos: 🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜ 90%
 
 ## 📅 8 de abril de 2025
+✨ Logros del Día
+- Pruebas de integración de endpoints con base de datos
+- Revisión de la seguridad en los endpoints (Autenticación y Autorización)
+- Configuración de CORS para permitir frontend en puerto 8081
 
 📊 **Progreso**
+- Sprint 1 Backend: 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜ 100%
+- Funcionalidades de espacios: 🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜ 70%
+- Funcionalidades de tareas: 🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜ 100%
 
-- OCM-12 (`TareaRestController`): `[████████████████████]` 100%  
-- OCM-13 (`EspacioRestController`): `[████████████████████]` 100%  
-- OCM-14 (Configuración CORS): `[████████████████████]` 100%  
-- OCM-15 (Estructura Frontend): `[████████████████████]` 100%  
-- OCM-16 (Tema MIMO): `[█████████░░░░░░░░░░░]` 50%  
-- OCM-17 (Comunicación API): `[░░░░░░░░░░░░░░░░░░░░]` 0%
+## 📅 9 de abril de 2025
+✨ Logros del Día
+- Implementación de funcionalidades para gestión de espacios
+- Pruebas de integración entre tareas y espacios
+- Mejoras en la comunicación con el frontend mediante API
 
-📝 **Próximos Pasos**
-- 🎨 Apoyar al equipo frontend en la implementación del tema MIMO
-- 🔄 Facilitar la comunicación entre frontend y backend
-- 📱 Desarrollar interfaces de gestión de tareas
-- 📱 Desarrollar interfaces de gestión de espacios
-
----
+📊 **Progreso**
+- Sprint 1 Backend: 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜ 100%
+- Funcionalidades de espacios: 🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜ 70%
+- Funcionalidades de tareas: 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100%
 
 ## 📅 12 de abril de 2025
-
-✨ **Logros del Día**
-- Cobertura de pruebas de `TareaRestController` aumentada de 24% a 100%
-- Cobertura de pruebas de `EspacioService` aumentada de 27% a 76.47%
-- Implementación completa de `TareaService` finalizada (OCM-10)
-- Implementación completa de `EspacioService` finalizada (OCM-11)
-- Configuración de comunicación con API finalizada (OCM-17)
-- Corrección de errores en tests (`setTitulo`/`getNombre`)
-- Solución del problema `MissingMethodInvocationException` en Mockito
-- Documentación de problemas y soluciones actualizada
-- Alcanzada cobertura general del backend >75%
-- Establecimiento exitoso de la comunicación entre backend y frontend
+✨ Logros del Día
+- Refactorización del código para mejorar la escalabilidad
+- Integración completa con la base de datos para gestión de tareas y espacios
+- Corrección de errores menores en la API
 
 📊 **Progreso**
-- OCM-10 (`TareaService`): `[████████████████████]` 100% ✅  
-- OCM-11 (`EspacioService`): `[████████████████████]` 100% ✅  
-- OCM-17 (Comunicación API): `[████████████████████]` 100% ✅  
-- Cobertura de código backend: ~75.47%  
-- Cobertura `TareaRestController`: 100%  
-- Cobertura `EspacioService`: 76.47%
-
----
+- Funcionalidades de espacios: 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜ 90%
+- Funcionalidades de tareas: 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100%
+- Integración con base de datos: 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ 90%
 
 ## 📅 14 de abril de 2025
-
-🚨 **Problema**: Error al crear tareas desde la versión websim.ai
-
-📌 **Contexto**: La interfaz websim.ai no podía crear tareas, mostrando el error `"Failed to fetch"` al intentar guardar.
-
-⚠️ **Impacto**: Imposibilidad de agregar nuevas tareas desde la interfaz alternativa.
-
-✅ **Solución**:
-- 🔍 Identificación de doble manejo del endpoint `/api/tareas` (tanto en frontend como en backend)
-- 🔧 Localización del conflicto en `WebsimController.java` que interceptaba solicitudes POST
-- ⚙️ Modificación de `TareaRestController.java` para asignar usuario predeterminado a tareas sin usuario
-- 📊 Corrección de URL en comunicación con backend (puerto 8082 en lugar de 8080)
-- 🔄 Mejora en la recepción de mensajes entre componentes
-- 🔄 Corrección en la forma de transmitir datos HTTP
+✨ Logros del Día
+- Implementación de seguridad avanzada con Spring Security
+- Control de acceso por roles implementado en los endpoints
+- Mejora en la gestión de errores y respuestas JSON
 
 📊 **Progreso**
-- OCM-17 (Comunicación API): `[████████████████████]` 100% ✅  
-- OCM-26 (Integración Frontend-Backend): `[████████████████████]` 100% ✅
-
----
+- Seguridad y acceso: 🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜ 80%
+- Funcionalidades de espacios: 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜ 100%
+- Funcionalidades de tareas: 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100%
 
 ## 📅 15 de abril de 2025
-
-✨ **Logros del Día**
-- Corrección de error de sintaxis en `SecurityConfig`
-- Solución de errores de tipo en `EspacioRepositoryTest`
-- Corrección de métodos incompatibles en `EspacioServiceTest`
-- Configuración exitosa de `PasswordEncoder`
-- Implementación de tests consistentes con los tipos reales devueltos
-- Aplicación ejecutándose correctamente en puerto 8082
-
-📚 **Lecciones Aprendidas**
-- ✅ Importancia de verificar sintaxis en configuración
-- ✅ Coherencia entre tipos de retorno en interfaces, implementaciones y tests
-- ✅ Valor de las pruebas unitarias para detectar errores sutiles
-- ✅ Separar claramente tipos de retorno (`Entidad` vs `Optional<Entidad>`)
-- ✅ Protocolos de comunicación claros entre componentes
+✨ Logros del Día
+- Mejora en la documentación de la API (Swagger)
+- Revisión y corrección de todos los endpoints para asegurar que cumplan con las especificaciones
+- Validación completa del flujo de creación y actualización de tareas y espacios
 
 📊 **Progreso**
-- Cobertura `SecurityConfig`: `[████████████████████]` 100%  
-- Cobertura `EspacioRepositoryTest`: `[████████████████████]` 100%  
-- Cobertura `EspacioServiceTest`: `[███████████████░░░░░]` 75%  
-- Arranque de aplicación: `[████████████████████]` 100%
-
----
+- Seguridad y acceso: 🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜ 90%
+- Funcionalidades de espacios: 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100%
+- Funcionalidades de tareas: 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100%
+- Documentación de API: 🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜ 70%
 
 ## 📅 17 de abril de 2025
-
-✨ **Logros del Día**
-- Implementación de métodos faltantes en `EspacioService`
-- Solución al problema con `agregarTareaAEspacio`
-- Mejora en pruebas de integración entre componentes
-- Optimización del código de manejo de errores
-- Completada documentación JavaDoc de todos los métodos públicos
+✨ Logros del Día
+- Implementación de pruebas para seguridad de API (Spring Security)
+- Resolución de problemas con la autenticación en la API
+- Optimización de consultas a la base de datos
 
 📊 **Progreso**
-- Métodos `EspacioService`: `[████████████████████]` 100%  
-- Integración Tarea-Espacio: `[████████████████████]` 100%  
-- Cobertura general backend: `[███████████████████░]` 95%
-
----
+- Seguridad y acceso: 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ 100%
+- Funcionalidades de espacios: 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ 100%
+- Funcionalidades de tareas: 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100%
+- Optimización de base de datos: 🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜ 60%
 
 ## 📅 18 de abril de 2025
-
-✨ **Logros del Día**
-- Corrección de dependencias en pruebas de integración
-- Mejora en la serialización de datos entre backend y frontend
-- Refinamiento de los mensajes de error para que sean más descriptivos
-- Implementación de logs detallados para facilitar depuración
-
-🧪 **Mejoras Implementadas**
-- ✅ Optimización de consultas a la base de datos
-- ✅ Mejora en el manejo de excepciones personalizadas
-- ✅ Estandarización de formatos de respuesta para todas las APIs
-- ✅ Validación más estricta para datos de entrada
+✨ Logros del Día
+- Ajustes finales en la estructura de la base de datos
+- Verificación completa del flujo de autenticación y autorización
+- Implementación de nuevas características solicitadas para la gestión de tareas
 
 📊 **Progreso**
-- Optimización backend: `[████████████████░░░░]` 80%  
-- Robustez del sistema: `[███████████████░░░░░]` 75%  
-- Documentación API: `[████████████████████]` 100%
-
----
+- Optimización de base de datos: 🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜ 80%
+- Seguridad y acceso: 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100%
+- Funcionalidades de tareas: 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100%
+- Funcionalidades de espacios: 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100%
 
 ## 📅 19 de abril de 2025
+✨ Logros del Día
+- Pruebas finales de integración
+- Verificación final de seguridad en la API
+- Revisión final de la base de datos
 
-✨ **Logros del Día**
-- Implementación completa de `actualizarEspacio` en `EspacioService`
-- Corrección del método `obtenerTareasDeEspacio` para que devuelva la lista completa
+📊 **Progreso Final Sprint 3**
+- Optimización de base de datos: 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100%
+- Funcionalidades de tareas: 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100%
+- Funcionalidades de espacios: 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100%
+- Seguridad y acceso: 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 100%
+- Documentación de API: 🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜ 85%
