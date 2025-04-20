@@ -1,8 +1,8 @@
-# 🏰 Torre del Consejo (Backend) - Orden con MIMO
+# Backend - Orden con MIMO
 
 ## 📖 Visión General
 
-La Torre del Consejo (backend) de Orden con MIMO es una aplicación Spring Boot que implementa una API REST para gestionar tareas y espacios según el método MIMO. Este método, creado por Ana Belén Hernández durante su práctica como organizadora profesional (2018-2021), se basa en la filosofía de que "tu casa es tu mente", conectando la organización del espacio físico con el bienestar mental.
+El backend de Orden con MIMO es una aplicación Spring Boot que implementa una API REST para gestionar tareas y espacios según el método MIMO. Este método, creado por Ana Belén Hernández al observar que la mayoría de las personas necesitan ayuda para ordenar sus espacios, se basa en la filosofía de que "tu casa es tu mente", conectando la organización del espacio físico con el bienestar mental.
 
 ## 📘 Método MIMO
 
@@ -15,7 +15,7 @@ El método MIMO divide las tareas en cuatro dimensiones esenciales:
 
 ## 🏛️ Arquitectura
 
-La Torre del Consejo está estructurada según el patrón de capas:
+El backend está estructurado según el patrón de capas:
 
 - **Controladores REST**: Gestionan las peticiones HTTP y definen los endpoints de la API
 - **Servicios**: Implementan la lógica de negocio y las reglas del método MIMO
@@ -63,12 +63,12 @@ La Torre del Consejo está estructurada según el patrón de capas:
 
 ### Configuración
 
-- **CorsConfig**: Permite la comunicación con el frontend (Torre del Salón Real)
+- **CorsConfig**: Permite la comunicación con el frontend
 - **SecurityConfig**: Configura la seguridad básica de la aplicación
 
 ## 🔄 Comunicación con el Frontend
 
-La Torre del Consejo se comunica con la Torre del Salón Real (frontend) a través de su API REST. La configuración CORS permite solicitudes desde el puerto 8081, donde se ejecuta el frontend.
+El backend se comunica con el frontend a través de su API REST. La configuración CORS permite solicitudes desde el puerto 8081, donde se ejecuta el frontend.
 
 ## 📊 Cobertura de Pruebas
 
