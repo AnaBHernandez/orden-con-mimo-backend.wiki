@@ -1,272 +1,273 @@
-# 🚀 Problemas y Soluciones Backend
+# 🏰 Problemas y Soluciones de la Torre del Consejo (Backend)
 ---
-## 🛠️ Organización y Configuración  
-### ❌ Problema: Git no reconoce carpetas vacías  
-📌 **Contexto:** Git no incluía directorios vacíos en el control de versiones.  
-⚠️ **Impacto:** Estructura incompleta al clonar.  
+## 🛠️ Organización de los Archivos Reales
+### ❌ Problema: Los pergaminos vacíos no son reconocidos por los registros reales (Git)
+📌 **Contexto:** Los registros reales (Git) no incluían cámaras vacías (directorios) en el archivo histórico.  
+⚠️ **Impacto:** Estructura incompleta del palacio al clonar los archivos.  
 #### ✅ Solución:  
-- ✔️ Archivos `.gitkeep` en directorios necesarios
-- ✔️ Documentación de la convención
+- ✔️ Pergaminos en blanco (`.gitkeep`) en todas las cámaras necesarias
+- ✔️ Documentación de la convención real para futuros escribas
 ---
-### ❌ Problema: Documentación en Confluence
-📌 **Contexto:** Limitaciones en versión gratuita de Confluence
-⚠️ **Impacto:** Documentación no centralizada
+### ❌ Problema: Limitaciones en los Anales del Reino (Confluence)
+📌 **Contexto:** Los anales oficiales tenían limitaciones en su versión gratuita
+⚠️ **Impacto:** Conocimientos del reino dispersos y difíciles de consultar
 #### ✅ Solución:  
-- 🔄 Migración a Wiki de GitHub  
-- 📄 Organización por páginas  
-- 🔗 Enlaces desde README  
+- 🔄 Migración a la Biblioteca Real (Wiki de GitHub)  
+- 📄 Organización por secciones y provincias  
+- 🔗 Referencias desde el Decreto Principal (README)  
 #### 🎯 Resultado:  
-- ✔️ Documentación accesible
-- ✔️ Mejor integración
-- ✔️ Control de versiones
+- ✔️ Sabiduría del reino accesible a todos los habitantes
+- ✔️ Mejor integración con los registros históricos
+- ✔️ Control de versiones de los documentos sagrados
 ---
-### ❌ Problema: Organización de Jira  
-📌 **Contexto:** Confusión en estructura
-⚠️ **Impacto:** Dificultad en seguimiento
+### ❌ Problema: Desorganización en las Tareas Reales (Jira)  
+📌 **Contexto:** Confusión en la asignación de misiones
+⚠️ **Impacto:** Dificultad para seguir el progreso del reino
 #### ✅ Solución:  
-- 📌 Organización por arquitectura  
-- 🏗️ Épicas por componente  
-- 📆 Sprints semanales  
-- 🏷️ Etiquetas consistentes  
+- 📌 Organización por provincias MIMO  
+- 🏗️ Misiones principales por componente del reino  
+- 📆 Ciclos lunares de planificación (sprints semanales)  
+- 🏷️ Sellos reales consistentes (etiquetas)  
 #### 🎯 Resultado:  
-- ✔️ Mejor visualización
-- ✔️ Planificación clara
-- ✔️ Organización coherente
+- ✔️ Mejor visualización de las tareas del reino
+- ✔️ Planificación clara para todos los habitantes
+- ✔️ Organización coherente de las misiones reales
 ---
-## 🧑‍💻 Implementación de Entidades  
-### ❌ Problema: Acentos en enumerados Java  
-📌 **Contexto:** Java no permite acentos en `enum`  
-⚠️ **Impacto:** Categorías MIMO incorrectas  
+## 🧑‍💻 Las Cuatro Provincias del Reino (Implementación MIMO)  
+### ❌ Problema: La lengua antigua no acepta acentos en nombres oficiales  
+📌 **Contexto:** El lenguaje real (Java) no permite acentos en declaraciones oficiales (`enum`)  
+⚠️ **Impacto:** Nombres incorrectos de las provincias MIMO  
 #### ✅ Solución:  
-- 📝 Atributo `displayName`  
-- ⚙️ Constructor con acentos  
-- 🔍 Método `getDisplayName()`  
-- ✍️ Override `toString()`  
+- 📝 Pergamino auxiliar con el nombre verdadero (`displayName`)  
+- ⚙️ Ceremonia de nombramiento con acentos (constructor)  
+- 🔍 Método de proclamación (`getDisplayName()`)  
+- ✍️ Decreto oficial para la representación (`toString()`)  
 #### 🎯 Resultado:
-- ✔️ Categorías correctas
-- ✔️ Fidelidad MIMO
-- ✔️ Código compatible
+- ✔️ Nombres correctos de las provincias
+- ✔️ Fidelidad a la tradición MIMO
+- ✔️ Compatibilidad con las leyes del reino
 ---
-## 🖥️ Base de Datos y Persistencia  
-### ❌ Problema: Relación bidireccional  
-📌 **Contexto:** Relación Espacio-Tareas  
-⚠️ **Impacto:** Posibles inconsistencias  
+## 🖥️ El Gran Archivo del Reino (Base de Datos)  
+### ❌ Problema: Alianza entre Territorios y Misiones (Relación bidireccional)  
+📌 **Contexto:** Vínculo entre Espacios y Tareas  
+⚠️ **Impacto:** Posibles contradicciones en los registros reales  
 #### ✅ Solución:  
-- ✔️ @OneToMany con mappedBy
-- ✔️ Métodos helper
-- ✔️ Cascade y orphanRemoval
-- ✔️ FetchType.LAZY
+- ✔️ Pacto de jurisdicción (@OneToMany con mappedBy)
+- ✔️ Métodos de ayuda para mantener el orden
+- ✔️ Decreto de unión (Cascade) y limpieza (orphanRemoval)
+- ✔️ Invocación diferida de aliados (FetchType.LAZY)
 #### 🎯 Resultado:
-- ✔️ Integridad mantenida
-- ✔️ Persistencia correcta
-- ✔️ Tests exitosos
+- ✔️ Integridad de los registros reales
+- ✔️ Persistencia correcta de alianzas
+- ✔️ Verificación exitosa de los pactos
 ---
-### ❌ Problema: Acceso H2 Console  
-📌 **Contexto:** Bloqueo por Spring Security  
-⚠️ **Impacto:** Verificación impedida  
+### ❌ Problema: Acceso a las Bóvedas del Reino (H2 Console)  
+📌 **Contexto:** Los guardias reales (Spring Security) bloqueaban el acceso  
+⚠️ **Impacto:** Imposible verificar el contenido de los archivos  
 #### ✅ Solución:  
-- ✔️ Configuración SecurityConfig
-- ✔️ Desactivación CSRF
-- ✔️ Ajuste frameOptions
+- ✔️ Decreto real de acceso (SecurityConfig)
+- ✔️ Suspensión temporal de la protección ante ataques (CSRF)
+- ✔️ Permisos especiales para ventanas mágicas (frameOptions)
 #### 🎯 Resultado:
-- ✔️ Acceso exitoso
-- ✔️ Verificación posible
-- ✔️ Mejor desarrollo
+- ✔️ Acceso controlado a las bóvedas
+- ✔️ Verificación de registros posible
+- ✔️ Mejor desarrollo de los sistemas del reino
 ---
-### ❌ Problema: Configuración del entorno entre Replit y VS Code
-📌 **Contexto:** Necesidad de mantener el proyecto funcionando tanto en Replit como en VS Code.
-⚠️ **Impacto:** Diferencias en la configuración y comportamiento entre ambos entornos.
+### ❌ Problema: Diferentes Territorios del Reino (Replit vs VS Code)
+📌 **Contexto:** Necesidad de mantener la Torre del Consejo funcionando en diferentes territorios.
+⚠️ **Impacto:** Incompatibilidades entre las tierras de Replit y las tierras de VS Code.
 #### ✅ Solución:
-- 🔧 Configuración específica en `.replit` para el entorno Replit
-- ⚙️ Ajuste de `application.properties` para funcionar en ambos entornos
-- 📝 Documentación de las diferencias y configuraciones necesarias
+- 🔧 Pergamino especial (`.replit`) para las tierras de Replit
+- ⚙️ Decreto adaptable (`application.properties`) para funcionar en ambos territorios
+- 📝 Registro de diferencias entre reinos y ajustes necesarios
 #### 🎯 Resultado:
-- ✔️ Proyecto ejecutándose correctamente en ambos entornos
-- ✔️ Flujo de trabajo consistente
-- ✔️ Tests pasando en ambas plataformas
+- ✔️ La Torre del Consejo se mantiene firme en ambos territorios
+- ✔️ Los mensajeros reales trabajan de forma consistente
+- ✔️ Las pruebas mágicas funcionan en ambas tierras
 ---
-## 🧪 Testing y Calidad de Código
-### ❌ Problema: Stubbing innecesario en tests Mockito
-📌 **Contexto:** Al ejecutar tests con Mockito, aparecía `UnnecessaryStubbingException`
-⚠️ **Impacto:** Fallos en la ejecución de pruebas y build
+## 🧪 La Orden de los Magos (Testing y Calidad)
+### ❌ Problema: Hechizos innecesarios en rituales mágicos (Stubbing en tests Mockito)
+📌 **Contexto:** Al ejecutar rituales mágicos, aparecía el error `UnnecessaryStubbingException`
+⚠️ **Impacto:** Fallos en los rituales de verificación y construcción
 #### ✅ Solución:
-- 🔍 Identificar stubs no utilizados mediante mensajes de error
-- 🗑️ Eliminar configuraciones de mock que no se utilizan
-- ✅ Añadir aserciones para variables declaradas pero no verificadas
-- 🧙‍♂️ Alternativamente, usar `lenient()` o `@MockitoSettings(strictness = Strictness.LENIENT)`
+- 🔍 Identificar encantamientos no usados mediante mensajes en cristales mágicos
+- 🗑️ Eliminar hechizos no utilizados en los rituales
+- ✅ Añadir versos de confirmación para elementos declarados pero no verificados
+- 🧙‍♂️ Alternativamente, usar hechizos de indulgencia (`lenient()` o `@MockitoSettings(strictness = Strictness.LENIENT)`)
 #### 🎯 Resultado:
-- ✔️ Tests más limpios y mantenibles
-- ✔️ Mejor detección de código no utilizado
-- ✔️ Build exitoso y tests pasando
+- ✔️ Rituales mágicos más limpios y mantenibles
+- ✔️ Mejor detección de encantamientos en desuso
+- ✔️ Ceremonias exitosas con todos los rituales aprobados
 ---
-### ❌ Problema: Integración de JaCoCo para cobertura
-📌 **Contexto:** Necesidad de verificar cobertura del 70% requerida
-⚠️ **Impacto:** Sin métricas objetivas de calidad
+### ❌ Problema: Medición de la magia del reino (JaCoCo)
+📌 **Contexto:** Necesidad de verificar que al menos el 70% del reino está protegido por magia
+⚠️ **Impacto:** Sin forma de medir la fuerza mágica
 #### ✅ Solución:
-- 🔧 Configuración de JaCoCo en pom.xml
-- 📊 Definición de reglas de cobertura
-- 📁 Asegurar estructura correcta sin duplicados
-- 🔍 Verificación en /target/site/jacoco/
+- 🔧 Configuración del Orbe JaCoCo en el grimorio principal (pom.xml)
+- 📊 Definición de reglas de protección mágica
+- 📁 Asegurar estructura correcta sin duplicados de hechizos
+- 🔍 Consulta del mapa mágico en /target/site/jacoco/
 #### 🎯 Resultado:
-- ✔️ Informes detallados de cobertura
-- ✔️ Identificación de áreas para mejorar
-- ✔️ Cumplimiento del requisito >70%
+- ✔️ Mapas detallados de la protección mágica
+- ✔️ Identificación de áreas para reforzar
+- ✔️ Cumplimiento del requisito >70% de cobertura mágica
 ---
-## 🔄 Restructuración del Proyecto
-### ❌ Problema: Cambio de Arquitectura de Proyecto
-📌 **Contexto:** Necesidad de migrar de una arquitectura monolítica con Thymeleaf a una separación frontend-backend.
-⚠️ **Impacto:** Estructura del proyecto desorganizada y necesidad de replanificar.
+## 🔄 Reconstrucción de las Torres
+### ❌ Problema: Cambio en la Gran Arquitectura del Reino
+📌 **Contexto:** Necesidad de separar la Torre del Consejo (backend) de la Torre del Salón Real (frontend).
+⚠️ **Impacto:** Estructura del reino alterada, requiriendo nuevo plan.
 #### ✅ Solución:
-- 🔄 Eliminación y recreación del proyecto en Jira
-- 🧩 Reorganización de tareas por componentes funcionales
-- 📝 Creación de nueva documentación de arquitectura
-- 🔍 Revisión de dependencias entre tareas
+- 🔄 Rediseño del mapa de misiones reales (Jira)
+- 🧩 Reorganización de tareas por provincias MIMO
+- 📝 Creación de nuevos planos arquitectónicos
+- 🔍 Revisión de dependencias entre torres
 #### 🎯 Resultado:
-- ✔️ Estructura más clara y mantenible
-- ✔️ Mejor visibilidad del progreso del proyecto
-- ✔️ Adaptación exitosa a los nuevos requisitos arquitectónicos
+- ✔️ Estructura más clara y mantenible del reino
+- ✔️ Mejor visibilidad del progreso de construcción
+- ✔️ Adaptación exitosa a los nuevos requisitos reales
 ---
-### ❌ Problema: Renombrado del Repositorio Git
-📌 **Contexto:** Necesidad de cambiar el nombre del repositorio para reflejar la nueva estructura.
-⚠️ **Impacto:** Problemas con URLs y referencias remotas.
+### ❌ Problema: Renombramiento de los Registros Reales (Repositorio Git)
+📌 **Contexto:** Necesidad de cambiar el nombre de los archivos históricos para reflejar la nueva estructura.
+⚠️ **Impacto:** Confusión en rutas y referencias a los documentos antiguos.
 #### ✅ Solución:
-- 🔄 Cambio de nombre en la plataforma GitHub
-- 🔗 Actualización de URL remota en repositorio local
-- 📋 Asegurar la sincronización de cambios locales
-- 📝 Actualización de referencias en documentación
+- 🔄 Cambio de nombre en la Biblioteca Central (GitHub)
+- 🔗 Actualización de referencias en pergaminos locales
+- 📋 Asegurar la sincronización de registros locales y centrales
+- 📝 Actualización de referencias en todos los documentos oficiales
 #### 🎯 Resultado:
-- ✔️ Repositorio correctamente renombrado
-- ✔️ Sincronización exitosa de cambios
-- ✔️ Coherencia entre nomenclatura y arquitectura
+- ✔️ Registros históricos correctamente renombrados
+- ✔️ Sincronización exitosa de todos los archivos
+- ✔️ Coherencia entre la nueva estructura y los nombres
 ---
-## 📊 Gestión del Proyecto
-### ❌ Problema: Pérdida de Cronograma
-📌 **Contexto:** Al recrear el proyecto en Jira, se perdió el cronograma original.
-⚠️ **Impacto:** Incertidumbre sobre plazos y entregables.
+## 📊 Administración del Reino
+### ❌ Problema: Pérdida del Calendario Real
+📌 **Contexto:** Al reconstruir las misiones en Jira, se perdió el calendario original.
+⚠️ **Impacto:** Incertidumbre sobre los plazos de construcción del reino.
 #### ✅ Solución:
-- 📅 Creación de una nueva estructura de sprints
-- 🔄 Ajuste de fechas considerando el tiempo perdido
-- 📋 Replanificación de tareas con nuevas dependencias
-- 📊 Documentación del nuevo cronograma
+- 📅 Creación de nuevos ciclos lunares (sprints)
+- 🔄 Ajuste de fechas considerando el tiempo transcurrido
+- 📋 Replanificación de misiones con nuevas dependencias
+- 📊 Documentación del nuevo calendario real
 #### 🎯 Resultado:
-- ✔️ Cronograma actualizado y realista
-- ✔️ Visibilidad clara de los plazos
-- ✔️ Mejor seguimiento del progreso
+- ✔️ Calendario real actualizado y realista
+- ✔️ Visibilidad clara de los plazos de construcción
+- ✔️ Mejor seguimiento del progreso de las torres
 ---
-### ❌ Problema: Inconsistencia en la Documentación
-📌 **Contexto:** Documentación desactualizada tras los cambios arquitectónicos.
-⚠️ **Impacto:** Confusión sobre la estructura y funcionamiento del sistema.
+### ❌ Problema: Inconsistencia en los Pergaminos Reales (Documentación)
+📌 **Contexto:** Pergaminos desactualizados tras los cambios arquitectónicos.
+⚠️ **Impacto:** Confusión sobre la estructura y funcionamiento del reino.
 #### ✅ Solución:
-- 📝 Actualización completa del README
-- 🏗️ Creación de documentación específica de arquitectura
-- 🔄 Migración de la documentación a formato Markdown
-- 🔗 Enlaces entre documentos para mejor navegación
+- 📝 Actualización completa del Decreto Principal (README)
+- 🏗️ Creación de pergaminos específicos de arquitectura
+- 🔄 Migración de la documentación al lenguaje de los sabios (Markdown)
+- 🔗 Referencias cruzadas entre pergaminos para mejor navegación
 #### 🎯 Resultado:
-- ✔️ Documentación coherente con la arquitectura actual
-- ✔️ Mejor comprensión del sistema para nuevos desarrolladores
-- ✔️ Mayor facilidad de mantenimiento
+- ✔️ Documentación coherente con la nueva estructura del reino
+- ✔️ Mejor comprensión para nuevos habitantes
+- ✔️ Mayor facilidad de mantenimiento de las crónicas
 ---
-## 🖥️ Implementación Técnica
-### ❌ Problema: Comunicación Frontend-Backend
-📌 **Contexto:** Necesidad de configurar CORS para permitir comunicación entre frontend y backend separados.
-⚠️ **Impacto:** Errores de acceso y problemas de integración.
+## 🖥️ Los Mensajeros Reales (Implementación Técnica)
+### ❌ Problema: Comunicación Entre Torres
+📌 **Contexto:** Necesidad de establecer rutas seguras entre la Torre del Consejo y la Torre del Salón Real.
+⚠️ **Impacto:** Mensajeros rechazados y comunicación interrumpida.
 #### ✅ Solución:
-- ⚙️ Implementación de CorsConfig en el backend
-- 🔐 Configuración específica para orígenes permitidos
-- 🧪 Pruebas exhaustivas de comunicación
-- 📝 Documentación del mecanismo de comunicación
+- ⚙️ Decreto real para mensajeros (CorsConfig) en la Torre del Consejo
+- 🔐 Rutas específicas para mensajeros autorizados
+- 🧪 Pruebas exhaustivas de envío de mensajes
+- 📝 Registro de protocolos de comunicación
 #### 🎯 Resultado:
-- ✔️ Comunicación correcta entre componentes
-- ✔️ Seguridad mantenida con configuración adecuada
-- ✔️ Base sólida para integración frontend-backend
+- ✔️ Comunicación fluida entre ambas torres
+- ✔️ Seguridad mantenida en todo el reino
+- ✔️ Base sólida para la unidad del Reino MIMO
 ---
-### ❌ Problema: Transformación de Controladores Thymeleaf a REST
-📌 **Contexto:** Necesidad de convertir controladores MVC a controladores REST.
-⚠️ **Impacto:** Cambios significativos en la lógica de controladores.
+### ❌ Problema: Transformación de los Heraldos del Reino (Controladores Thymeleaf a REST)
+📌 **Contexto:** Necesidad de convertir heraldos tradicionales en mensajeros modernos.
+⚠️ **Impacto:** Cambios significativos en los protocolos de comunicación.
 #### ✅ Solución:
-- 🔄 Creación de nuevos controladores con anotación @RestController
-- 📊 Estructura de respuestas JSON coherente
-- 🧪 Tests de integración para validar endpoints
-- 📝 Documentación clara de la API
+- 🔄 Creación de una nueva orden de mensajeros (@RestController)
+- 📊 Estructura de pergaminos (JSON) coherente y legible
+- 🧪 Pruebas de los nuevos protocolos de mensajería
+- 📝 Documentación clara de las rutas de comunicación
 #### 🎯 Resultado:
-- ✔️ API REST funcional y bien estructurada
-- ✔️ Separación clara entre backend y frontend
-- ✔️ Mayor flexibilidad para futuras integraciones
+- ✔️ Sistema de mensajería moderno y eficiente
+- ✔️ Separación clara entre las torres del reino
+- ✔️ Mayor flexibilidad para futuras alianzas
 ---
-## 📚 Lecciones Aprendidas
-- 📚 Planificación arquitectónica anticipada: Definir claramente la arquitectura antes de comenzar el desarrollo para evitar cambios estructurales profundos
-- 📚 Control de versiones temprano: Establecer el repositorio Git con la estructura correcta desde el inicio del proyecto
-- 📚 Documentación continua: Actualizar la documentación en paralelo a los cambios de código para mantener la coherencia
-- 📚 Gestión ágil del cambio: Adaptar la metodología y herramientas para responder rápidamente a cambios de requisitos
-- 📚 Pruebas de integración temprana: Validar la comunicación entre componentes desde las fases iniciales del desarrollo
+## 📚 Enseñanzas del Consejo Real
+- 📚 Planificación arquitectónica anticipada: Diseñar los planos del reino antes de comenzar la construcción
+- 📚 Control de registros históricos: Establecer los archivos con la estructura correcta desde los cimientos
+- 📚 Documentación continua: Actualizar los pergaminos en paralelo a la construcción de las torres
+- 📚 Administración ágil del cambio: Adaptar los métodos de construcción para responder a cambios en los deseos reales
+- 📚 Pruebas de comunicación temprana: Verificar el funcionamiento de los mensajeros desde las primeras etapas
 ---
-## 🧪 Problemas Específicos en Testing
-### ❌ Problema: Error en tests de EspacioServiceTest
-📌 **Contexto:** Al implementar pruebas para EspacioService, aparecían errores porque los métodos getTitulo() y setTitulo() estaban siendo utilizados en lugar de getNombre() y setNombre().
-⚠️ **Impacto:** Tests fallando y bloqueando la verificación de funcionalidades clave.
+## 🧪 Desafíos de la Orden de los Magos (Testing)
+### ❌ Problema: Error en los rituales de verificación (EspacioServiceTest)
+📌 **Contexto:** Al realizar pruebas para el Registro de Territorios, aparecían errores porque se invocaban hechizos incorrectos (getTitulo/setTitulo en vez de getNombre/setNombre).
+⚠️ **Impacto:** Rituales de verificación fallidos, impidiendo la confirmación de los territorios.
 #### ✅ Solución:
-- ✔️ Identificación de inconsistencias entre nombres de métodos en las clases de modelos (Tarea)
-- ✔️ Corrección de los métodos en tests (setTitulo/getTitulo → setNombre/getNombre)
-- ✔️ Estandarización de nomenclatura en todas las pruebas
-- ✔️ Verificación de coherencia con la implementación real
+- ✔️ Identificación de inconsistencias en los nombres de hechizos
+- ✔️ Corrección de los encantamientos en los rituales (setTitulo/getTitulo → setNombre/getNombre)
+- ✔️ Estandarización de la lengua mágica en todas las pruebas
+- ✔️ Verificación de coherencia con los pergaminos reales
 #### 🎯 Resultado:
-- ✔️ Tests ejecutándose correctamente
-- ✔️ Aumento de cobertura de 27% a 76.47%
-- ✔️ Código más mantenible y coherente
+- ✔️ Rituales ejecutándose correctamente
+- ✔️ Aumento de la protección mágica de 27% a 76.47%
+- ✔️ Hechizos más mantenibles y coherentes
 ---
-### ❌ Problema: MissingMethodInvocationException en Mockito
-📌 **Contexto:** Al intentar configurar mocks en EspacioServiceTest, aparecía el error MissingMethodInvocationException cuando se intentaba hacer when(espacio1.getTareas()).thenReturn(tareas).
-⚠️ **Impacto:** Los tests fallaban con mensajes confusos y no se podía aumentar la cobertura.
+### ❌ Problema: Invocación Fallida (MissingMethodInvocationException en Mockito)
+📌 **Contexto:** Al configurar ilusiones mágicas en EspacioServiceTest, fallaba el hechizo when(espacio1.getTareas()).thenReturn(tareas).
+⚠️ **Impacto:** Rituales fallidos con mensajes crípticos y protección mágica insuficiente.
 #### ✅ Solución:
-- ✔️ Identificación del problema: espacio1 no era un mock sino un objeto real
-- ✔️ Creación de mock específico para el test en cuestión:
+- ✔️ Identificación del problema: el territorio no era una ilusión sino un objeto real
+- ✔️ Creación de una verdadera ilusión mágica para el ritual:
   - Espacio espacioMock = mock(Espacio.class);
   - when(espacioRepository.findById(1L)).thenReturn(Optional.of(espacioMock));
   - when(espacioMock.getTareas()).thenReturn(tareas);
-- ✔️ Reestructuración del enfoque de pruebas para mantener objetos reales y mocks claramente separados
+- ✔️ Reestructuración de los rituales para separar claramente objetos reales e ilusiones
 #### 🎯 Resultado:
-- ✔️ Tests estables y sin excepciones de Mockito
-- ✔️ Mayor claridad en la estructura de pruebas
-- ✔️ Mejor mantenibilidad del código de test
+- ✔️ Rituales estables y sin invocaciones fallidas
+- ✔️ Mayor claridad en la estructura mágica
+- ✔️ Mejor mantenimiento de los hechizos de protección
 ---
-### ❌ Problema: Cobertura incompleta en TareaRestController
-📌 **Contexto:** El controlador TareaRestController solo tenía 24% de cobertura, muy lejos del 70% requerido.
-⚠️ **Impacto:** Riesgo de funcionalidades no probadas en APIs críticas.
+### ❌ Problema: Protección insuficiente en el Portal Real (TareaRestController)
+📌 **Contexto:** El portal de comunicación de misiones solo tenía 24% de protección mágica, muy por debajo del 70% requerido por el Reino.
+⚠️ **Impacto:** Riesgo de mensajes perdidos en rutas críticas.
 #### ✅ Solución:
-- 📊 Análisis de métodos no cubiertos (PUT, DELETE, toggle-completada)
-- 🧪 Implementación de tests para todos los endpoints:
-  - ✔️ Pruebas de actualización de tareas
-  - ✔️ Pruebas de eliminación de tareas
-  - ✔️ Pruebas de toggle-completada
-- 🔍 Pruebas de casos de éxito y error (NOT_FOUND)
-- 📝 Asegurar que todos los caminos lógicos estén probados
+- 📊 Análisis de rutas desprotegidas (PUT, DELETE, toggle-completada)
+- 🧪 Implementación de hechizos para todas las rutas:
+  - ✔️ Protección para la actualización de misiones
+  - ✔️ Protección para la eliminación de misiones
+  - ✔️ Protección para cambios de estado
+- 🔍 Rituales para casos de éxito y fracaso (NOT_FOUND)
+- 📝 Asegurar que todos los senderos mágicos estén protegidos
 #### 🎯 Resultado:
-- ✔️ Aumento de cobertura del 24% al 100%
-- ✔️ Mayor confianza en la funcionalidad del API
-- ✔️ Documentación implícita del comportamiento esperado
+- ✔️ Aumento de la protección del 24% al 100%
+- ✔️ Mayor confianza en los mensajeros reales
+- ✔️ Documentación implícita de los protocolos de comunicación
 ---
-### ❌ Problema: Integración entre frontend y backend
-📌 **Contexto:** Necesidad de conectar las vistas con la API REST en servidores separados (puertos 8080 y 8081).
-⚠️ **Impacto:** Imposibilidad de mostrar y manipular datos desde el frontend.
+### ❌ Problema: Unificación de las Torres del Reino
+📌 **Contexto:** Necesidad de establecer comunicación entre las Salas Reales y los Consejeros en torres separadas (puertos 8082 y 8081).
+⚠️ **Impacto:** Imposibilidad de mostrar el estado del reino en los Salones Reales.
 #### ✅ Solución:
-- 🔧 Configuración de CORS en el backend para permitir peticiones desde localhost:8081
-- 📝 Implementación de servicio JavaScript para comunicación con APIs
-- 🎨 Aplicación correcta del tema Reino MIMO en la UI
-- 🔄 Gestión de estados de carga y errores en la interfaz
+- 🔧 Decreto real para mensajeros (CORS) permitiendo el paso entre torres
+- 📝 Creación de mensajeros personales (JavaScript) para la comunicación
+- 🎨 Aplicación del emblema real (MIMO) en todos los salones
+- 🔄 Gestión de situaciones de espera y errores en los mensajes
 #### 🎯 Resultado:
-- ✔️ Comunicación fluida entre frontend y backend
-- ✔️ Experiencia de usuario coherente con el tema Reino MIMO
-- ✔️ Manejo adecuado de estados y errores
+- ✔️ Comunicación fluida entre todas las torres del reino
+- ✔️ Experiencia de los ciudadanos coherente con la tradición MIMO
+- ✔️ Manejo adecuado de situaciones imprevistas
 ---
-### ❌ Problema: Mantenimiento de coherencia en nombres de métodos
-📌 **Contexto**: Inconsistencia entre nombres de métodos en interfaces (find, obtener) y sus implementaciones.
-⚠️ **Impacto**: Confusión en el código y dificultad de mantenimiento.
-#### ✅ Solución:
-- ✔️ Revisión sistemática de todas las interfaces y sus implementaciones
-- ✔️ Estandarización de nomenclatura siguiendo convenciones de Spring
-- ✔️ Actualización de documentación de APIs
-- ✔️ Corrección de tests afectados
+## 🛠️ Problemas Específicos de la Torre del Consejo
+### ❌ Problema: Misiones sin territorios asignados
+📌 **Contexto:** Métodos incompletos para asignar misiones a territorios del reino.  
+⚠️ **Impacto:** Misiones perdidas sin lugar en el mapa del reino.
+#### ✅ Solución:  
+- 🔄 Implementación del decreto para asignar misiones a territorios
+- 🛠️ Corrección del censo de misiones por territorio
+- 📝 Validación de la existencia de territorios antes de asignar misiones
+- 💾 Registro adecuado de todas las asignaciones
 #### 🎯 Resultado:
-- ✔️ Mayor coherencia en el código
-- ✔️ Facilidad de mantenimiento
-- ✔️ Mejor comprensión del sistema
+- ✔️ Misiones correctamente asignadas a sus territorios
+- ✔️ Censo completo de misiones por territorio
+- ✔️ Validación para evitar asignaciones incorrectas
