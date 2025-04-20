@@ -212,7 +212,7 @@ Se ha perfeccionado la forma en que las misiones (tareas) se asignan a los terri
 - Cobertura general backend: [███████████████████░] 95%
 
 ## 📅 18 de abril de 2025
-### ✨ Logros del Día
+✨ Logros del Día
 ```diff
 + Corrección de dependencias en pruebas de integración
 + Mejora en la serialización de datos entre backend y frontend
