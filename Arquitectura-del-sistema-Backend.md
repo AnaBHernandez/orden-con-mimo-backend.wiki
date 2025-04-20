@@ -70,7 +70,7 @@ El frontend se estructura de la siguiente manera:
 ## 📊 Diagrama de Arquitectura
 +---------------------+         +---------------------+         +------------------+
 |    FRONTEND         |         |     BACKEND         |         |    BASE DATOS    |
-| (Puerto 8081)       |  HTTP   | (Puerto 8080)       |  JPA    |                  |
+| (Puerto 8081)       |  HTTP   | (Puerto 8082)       |  JPA    |                  |
 +---------------------+         +---------------------+         +------------------+
 | Thymeleaf Templates | <-----> |    API REST         | <-----> | H2 (en memoria)  |
 | HTML/CSS            |  REST   |    Spring Boot      |         |                  |
