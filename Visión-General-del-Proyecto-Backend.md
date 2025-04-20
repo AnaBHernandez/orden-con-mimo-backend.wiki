@@ -2,64 +2,76 @@
 
 ## 🎯 Propósito
 
-El proyecto **"Orden con MIMO"** surge como respuesta a la necesidad de organización personal en un mundo cada vez más complejo. La aplicación implementa el método MIMO (**Mírate**, **Imagina**, **Muévete**, **Ordena**) para proporcionar un enfoque estructurado y efectivo para la gestión de tareas y espacios físicos.
+El proyecto **"Orden con MIMO"** en su componente backend (la "Torre del Consejo" del reino) implementa la lógica de negocio y el almacenamiento de datos para el método MIMO (**Mírate**, **Imagina**, **Muévete**, **Ordena**). Esta torre proporciona los servicios y APIs necesarios para gestionar tareas y espacios de manera eficiente, sirviendo como el centro de conocimiento y organización del Reino MIMO.
 
 ---
 
 ## ✅ Objetivos Principales
 
-1. **Facilitar la organización personal**: Proporcionar herramientas que simplifiquen la gestión diaria de tareas y compromisos.
-2. **Implementar el método MIMO**: Ofrecer un sistema que permita categorizar actividades según las cuatro fases del método.
-3. **Gestionar espacios físicos**: Permitir organizar tareas por ubicaciones o espacios concretos.
-4. **Visualizar el progreso**: Proporcionar métricas y estadísticas sobre la evolución de tareas.
-5. **Maximizar la productividad**: Ayudar a los usuarios a enfocarse en lo importante mediante un sistema intuitivo.
+1. **Implementar el método MIMO**: Establecer las estructuras de datos y lógica para la categorización MIMO.
+2. **Facilitar la organización personal**: Proporcionar APIs robustas para la gestión de tareas y espacios.
+3. **Garantizar la persistencia**: Asegurar que toda la información se almacene de manera segura y eficiente.
+4. **Proporcionar servicios escalables**: Desarrollar servicios que puedan crecer con las necesidades del reino.
+5. **Asegurar la integridad de datos**: Implementar validaciones y reglas de negocio para mantener la coherencia.
 
 ---
 
-## 📦 Alcance del Proyecto
+## 📦 Alcance del Proyecto Backend
 
 ### ✔️ Incluido en el alcance
 
 - Sistema completo de gestión de tareas (CRUD)
+- API REST para todas las operaciones
 - Categorización según el método MIMO
 - Gestión de espacios físicos
-- Interfaz web intuitiva con **Thymeleaf**
-- Sistema de autenticación de usuarios
 - Persistencia de datos
+- Tests unitarios y de integración
 
 ### ❌ Fuera del alcance inicial
 
-- Aplicación móvil nativa
-- Sincronización con servicios de terceros
-- Funcionalidades colaborativas entre usuarios
-- Sistema de notificaciones push
+- Integración con servicios externos
+- Funcionalidades avanzadas de búsqueda
+- Sistema complejo de notificaciones
+- Generación de informes detallados
 
 ---
 
-## 👤 Usuarios Objetivo
+## 🏗️ Arquitectura Backend
 
-- Personas interesadas en sistemas de organización personal
-- Profesionales con múltiples responsabilidades
-- Estudiantes que necesitan organizar sus tareas
-- Cualquier persona que busque implementar el método MIMO en su día a día
+El backend está organizado en capas:
+
+- **Controladores REST**: Gestionan las peticiones HTTP y las respuestas
+- **Servicios**: Implementan la lógica de negocio
+- **Repositorios**: Manejan la persistencia de datos
+- **Modelos**: Definen las entidades del sistema
+- **Configuración**: Gestiona aspectos como seguridad y CORS
 
 ---
 
-## 💎 Valor Diferencial
+## 🌐 APIs y Comunicación
 
-A diferencia de otras aplicaciones de gestión de tareas, **"Orden con MIMO"** se distingue por:
+- Endpoints RESTful para tareas y espacios
+- Respuestas en formato JSON
+- Validación de peticiones
+- Manejo de errores con códigos HTTP adecuados
 
-1. **Implementación específica del método MIMO**
-2. **Enfoque en espacios físicos además de tareas**
-3. **Simplicidad y enfoque en lo esencial**
-4. **Diseño intuitivo orientado a la productividad**
+---
+
+## 💾 Modelo de Datos
+
+Las principales entidades del sistema son:
+
+- **Tarea**: Representa una actividad a realizar, asociada a una categoría MIMO
+- **Espacio**: Representa un lugar físico donde se realizan tareas
+- **CategoriaMIMO**: Enum que define las cuatro categorías del método
+- **Usuario**: Almacena información básica del usuario
 
 ---
 
 ## 📈 Criterios de Éxito
 
-- ✅ Implementación completa de las funcionalidades del MVP
+- ✅ API REST completa y funcional
 - ✅ 70% de cobertura de tests
-- ✅ Código limpio siguiendo principios **SOLID**
+- ✅ Código limpio siguiendo principios SOLID
 - ✅ Documentación técnica completa
-- ✅ Interfaz de usuario intuitiva y responsiva
+- ✅ Tiempo de respuesta optimizado
