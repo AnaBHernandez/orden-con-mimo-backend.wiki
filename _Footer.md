@@ -6,7 +6,7 @@
 
 Como creadora del método MIMO, he desarrollado este sistema integral de organización personal que conecta el espacio físico con el bienestar mental. Mi filosofía "tu casa es tu mente" es el fundamento de esta metodología que ahora comparto a través de esta interfaz de usuario.
 
-### 💡 Mi Inspiración y Propósito
+## 💡 Mi Inspiración y Propósito
 
 Desarrollé el método MIMO observando patrones en mi propia experiencia, identificando que cuando equilibramos introspección, creatividad, acción y estructura, alcanzamos mayor armonía y productividad. Para representar estas dimensiones, seleccioné cuidadosamente estos colores:
 
