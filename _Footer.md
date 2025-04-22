@@ -2,9 +2,9 @@
 
 ## 🌟 Mi Viaje como Creadora del Método MIMO
 
-¡Descubre toda la documentación sobre el frontend del proyecto Orden con MIMO, una aplicación basada en mi método MIMO: Mírate, Imagina, Muévete, Ordena!
+**¡Descubre toda la documentación sobre el frontend del proyecto Orden con MIMO, una aplicación basada en mi método MIMO: Mírate, Imagina, Muévete, Ordena!**
 
-Como creadora del método MIMO, he desarrollado este sistema integral de organización personal que conecta el espacio físico con el bienestar mental. Mi filosofía "tu casa es tu mente" es el fundamento de esta metodología que ahora comparto a través de esta interfaz de usuario.
+**Como creadora del método MIMO, he desarrollado este sistema integral de organización personal que conecta el espacio físico con el bienestar mental. Mi filosofía "tu casa es tu mente" es el fundamento de esta metodología que ahora comparto a través de esta interfaz de usuario.**
 
 ## 💡 Mi Inspiración y Propósito
 
