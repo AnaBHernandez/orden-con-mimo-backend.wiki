@@ -74,8 +74,6 @@ SELECT * FROM tarea; -- Debe estar vacía inicialmente
 
 ## 3. Verificación en H2 Console (La Persistencia de Datos)
 
-> **Contexto:** Se muestra cómo los cambios realizados a través de Postman se reflejan en la base de datos subyacente.
-
 ### 3.1. Ver Todas las Tareas (Después del CRUD)
 
 
